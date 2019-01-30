@@ -1,7 +1,7 @@
 # Gathering pertinent information
 ## Existing solutions
 The existing solutions of the problem are:
-#  1.Rangavalli
+#  1. Rangavalli
 A machine to draw Rangavalli/Rangoli which is an art form from India in which patterns are created on the floor using materials such as colored rice, dry flour, colored sand or flower petals.
 ### Sketch
 ![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mainFrame.jpg)
