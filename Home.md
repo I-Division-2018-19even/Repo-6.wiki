@@ -176,10 +176,8 @@ system. A flowchart is depicted below in figure 3 which explains the processing 
  
 The  system  is  designed  to  perform  traditional  painting  using  open  source  framework  with  contemporary  tools  to  create  human  drawing 
 environment like situation. The flowchart for accomplishing such task is explained below 
- 
- 
-Fig.3 Flowchart of the system 
-4 
+
+ Flowchart of the system 
  
 ### SYSTEM ARCHITECTURE: 
  
