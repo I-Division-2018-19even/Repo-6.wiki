@@ -94,3 +94,79 @@ RAMBo	CNC controller	1	₹7,500.00	http://www.ebay.in/itm/321311390969?aff_sourc
 
 
 
+# 2 Rangoli making Robot  
+AIM: To make a robot which can draw simple shapes on the floor
+## LIST OF COMPONENTS:
+### 1: Arduino UNO
+![IMG 1](https://lh5.googleusercontent.com/_MVmJGxq2VcGjPmG2inL36D6_DFls6Vho6tdJtDfcPoy63-ZNdGsDstc58HLDQvhka3VB-iR-g_-342oaz1zQwPfY8Nwvx0rRAIvWF004W6QeVTLTU-EET90H8ZLMU8lPLXcbbM)
+### 2: H-Bridge L298
+[IMG 2](https://lh5.googleusercontent.com/u8F9e8Vf98NsGn9QHZ7pD4gzkuotfzUsw3noN3J7ymjAEaCQ6CklQzSaQADZGlh_5Ev9iTCVtreIjJWqfUi3YJ8nIROlaNYZXEsKSA9kn32QVIbxu5ydIUaC6oq27f6SqRXKamQ)
+### 3: 2200 mAh Battery
+![IMAG 3](https://lh4.googleusercontent.com/2Kc8HtaBjQxr_2FHfArEmR8jor0k1hRtwgRK0f0XNpBFxpmpTEkDL0Rd-4oh1Ore5Rons7ddEjs6Pz0JIpsL_NG8plvLYSkn-CHrR3rM105vA6ktcdMi0yCIGw1LhIlJH-aFsuY)
+### 3: Caster wheel
+![IMAG 4](https://lh6.googleusercontent.com/vS6SVLq8Fv8C_HFTONT29HQGzUmZ0zexwbC8XeK7wHjGSHDlmzcnWxxgPCqDDKYMZ6KxEIaNdQXKGmNAa5hAhtmFfZncdJ0STo-yfILwia-O1mO51MAyNjuouXqcJerktcFbSDs)
+### 4: Robot Mount
+![IMAG 4](https://lh5.googleusercontent.com/tjbUyerklKJA1GsJwg6_8g7c0WukZfLknFHyBroKezGkl38NTlh8Iz4F2YaHqKU2_uLiynOd85A47M4hNOkpgxOfqOw0Tr_ZierFfXIw1uXqbJMHAdY_3mPxcDwMkmLYYiyRNlg)
+### 5: 2 DC motors
+![IMAG 5](https://lh4.googleusercontent.com/xrF3MaYEa370v2rcFL5gBWx5AwDt9TKNoK2M-oSLeupp8nOKqQWREym2dtKxJPgwAIoUi5Aji5fPM0FAK2l0t5Cysipp4HhT4RkPr9J6ZDEFUgcJ5Lcv__JE6nxcIlX99MqAzHk)
+
+### 6: 1 Servo motor
+![](http://3.bp.blogspot.com/-be-D2xbU-Ig/VRgQZST5zdI/AAAAAAAAAD8/pZLP58HFtLk/s1600/download.jpg)
+### 8:  Wheels
+![](https://lh5.googleusercontent.com/I65_4arV6pF-oEkWnAa_vxKCX7mEFz7BxJnJBD1kSrfz2k1I4lW9rCEdrZL3q_UgWJdENhG9Eg37riEmKV6WjTb4vEwPq3rQxvrEm9xmWfhp4ikYcstVKqDTxwbX8nRHJzpNSEU)
+
+## SOURCE(S) OF COMPONENTS:
+1.	Lajpat Rai Market, Chandni Chowk
+2.	IED lab
+
+## WORKING:
+
+We'll be given a list of shapes by our mentor and we'll write the Arduino codes for the given shapes accordingly so that our robot is able to draw a rangoli of that shape taking care of where to and where not to drop the rangoli powder. 
+
+Also we'll ensure that the robot does not smudge the rangoli when it is moving.
+
+### INITIAL APPROACH:
+
+
+1.	First of all, we'll start by making a well-functional robot which is able to move according to the given shapes.
+2.	Our next milestone would be to attach a powder dropping device which is controlled by a servo motor. This device would control the powder-dropping process.
+3.	Our last aim would be to ensure that the robot does not smudge the already drawn figure when it is drawing overlapping figures.
+### TOOLS AND SOFTWARES USED:
+1.	Arduino IDE
+2.	Soldering kit
+![](http://1.bp.blogspot.com/-wSH5-uQlTjw/VUNBHvhJ2II/AAAAAAAAAE0/QIFdUu6nK5g/s1600/20150501_141455.jpg)
+LESSONS LEARNT
+1) We learnt how to use a lipo battery properly.
+2) We learnt how an h bridge works and how to use an h bridge properly.
+3) We learnt to deal with problems related to the arduino getting overheated
+4) We learnt the basic functioning of a basic arduino program,
+
+### CHALLENGES FACED
+1) Firstly, the h bridge refused to work properly,
+2) Then it would work properly with one motor but would get overheated when both the wheels
+would be connected to the arduino.
+3) Unfortunately, our arduino stopped working at the last moment.
+4)Calibrating the bot with respect to different surfaces.
+
+### PRACTICAL USAGE
+1) On a large scale the bot could be used to make the boundaries of racing tracks.
+2) The bot could also be used as an aid to teaching in pre-school where it could serve as
+an interactive and fun way to learn shapes, alphabets and serve as an extremely effective tool for visual learning.
+3) A more sophisticated version of the bot could also be used as an effective tool for interior decoration.
+
+### REFERENCES:
+1.	https://www.youtube.com/watch?v=W8Rcg6lYPcU
+2.	https://www.youtube.com/watch?v=f0ASGn7V-E8
+3.	http://www.arduino.cc/en/Main/ArduinoBoardUno
+4.	http://www.arduino.cc/en/Tutorial/HomePage
+
+
+
+
+
+
+
+
+
+
+
