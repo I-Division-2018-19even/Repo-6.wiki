@@ -154,52 +154,65 @@ would be connected to the arduino.
 an interactive and fun way to learn shapes, alphabets and serve as an extremely effective tool for visual learning.
 3) A more sophisticated version of the bot could also be used as an effective tool for interior decoration.
 
-### REFERENCES:
-1.	https://www.youtube.com/watch?v=W8Rcg6lYPcU
-2.	https://www.youtube.com/watch?v=f0ASGn7V-E8
-3.	http://www.arduino.cc/en/Main/ArduinoBoardUno
-4.	http://www.arduino.cc/en/Tutorial/HomePage
 
 # 3.SMART STRUCTURE FOR AUTOMATED RANGOLI
-AIM: To make a robot which can draw simple design on the floor with colour.
+AIM: To make a robot which can draw simple shapes on the floor
 ## SETUP EXPLANATION:  
  
-The best part of this system is its interactive behavior with the haptic device which is carried out using optical sensor for feedback. This feedback is processed and passed to Arduino  placed on the agent through wireless medium for controlling the movement of the agent. Arduino is an open-source physical computing platform based on a simple microcontroller board, and a development environment for writing software for the board. It is easy to implement, has a simple structure with huge functionality. In this system Arduino UNO board is used. Arduino is connected to a wireless device ZigBee for receiving signal from the system through ZigBee shield. For the movement of agent Johnson geared wheels having 7inches by 6inches dimension is used, the agent is significantly denoted by a glowing LED on center of the sprinkler in order to distinguish it from any other object in the vicinity of the camera. Johnson geared wheels are controlled by Arduino through Dual H-Bridge which accepts standard TTL logic levels and drive inductive loads such as motors. The Arduino is programmed to control the movement of the agent and for spraying color shown in IMG_15.
+The best part of this system is its interactive behavior with the haptic device shown in figure 2 which is carried out using optical sensor for feedback. This feedback is processed and passed to Arduino [6] placed on the agent through wireless medium for controlling the movement of the agent. Arduino is an open-source physical computing platform based on a simple microcontroller board, and a development environment for writing software for the board. It is easy to implement, has a simple structure with huge functionality. In this system Arduino UNO board is used. Arduino is connected to a wireless device ZigBee [7] for receiving signal from the system through ZigBee shield. For the movement of agent Johnson geared wheels having 7inches by 6inches dimension is used, the agent is significantly denoted by a glowing LED on center of the sprinkler in order to distinguish it from any other object in the vicinity of the camera. Johnson geared wheels are controlled by Arduino through Dual H-Bridge [8] which accepts standard TTL logic levels and drive inductive loads such as motors. The Arduino is programmed to control the movement of the agent and for spraying color shown in figure.5 
  Rangoli to be drawn is first browsed and then it is passed through an edge detection filter for extracting the edges of desired Rangoli. Layer 3 virtually project this edge detected image. The system begins examining starting with one corner then onto the next in a straight manner as it may be. Here supposition is that the canvas will be of square or rectangular shape henceforth examining for the focuses is raster scanning method. 
  while it likewise locates agent’s position at first glance which is projected in layer 4. While scanning, system compares layer1 and Layer3 of the multilayered approach. In the wake of getting agent’s position system sends agent to first spot on Physical Layer or Layer 1. From there onwards the system will begin spraying the color. The sprayed position and sprayed shape is checked by the camera where it is always sending the live status of the depiction to the computer. Computer compares the sprayed image with the desired pattern which helps in keeping track of the working of the 
-system. A flowchart is depicted below in IMG_16 which explains the processing of this system. 
+system. A flowchart is depicted below in figure 3 which explains the processing of this system. 
  
 
  
 ## SYSTEM DESIGN 
 ###  FUNCTIONALITY:  
  
-The  system  is  designed  to  perform  traditional  painting  using  open  source  framework  with  contemporary  tools  to  create  human  drawing environment like situation. The flowchart for accomplishing such task is explained below,
+The  system  is  designed  to  perform  traditional  painting  using  open  source  framework  with  contemporary  tools  to  create  human  drawing 
+environment like situation. The flowchart for accomplishing such task is explained below 
 
  Flowchart of the system 
  
 ### SYSTEM ARCHITECTURE: 
  
- The system architecture is described in two parts i.e. software architecture and physical architecture. IMG_17 depicts physical architecture of the system whereas figure 5 is software architecture of the system. Lower part of IMG_18 depicts position of haptic device and optical sensor. Upper part shows the system control through computer. There connection is through a wireless medium. 
+ The system architecture is described in two parts i.e. software architecture and physical architecture. Figure 4 depicts physical architecture of 
+the system whereas figure 5 is software architecture of the system. Lower part of figure 4 depicts position of haptic device and optical sensor. Upper 
+part shows the system control through computer. There connection is through a wireless medium. 
  
 ### RESULT & EXPERIMENTS 
  
-In this experiment we used haptic device with a sprinkler surmounted on it to draw the Rangoli. An image of Rangoli was given as input to the system. The  IMG_19 shows browsed image of Rangoli, IMG_20 shows edge detected image,IMG_21 shows partial coloring by the agent and finally  complete painting by the agent respectively. During the experiments the color used in this painting (i.e. blue) is such that it sticks to the canvas, avoiding spreading of the color due the movements of wheels of the agent.  
+In this experiment we used haptic device with a sprinkler surmounted on it to draw the Rangoli. An image of Rangoli was given as input to the 
+system. The figure 7(a) shows browsed image of Rangoli, figure 7(b) shows edge detected image, figure 7(c) shows partial coloring by the agent 
+and finally figure 7(d) shows complete painting by the agent respectively. During the experiments the color used in this painting (i.e. blue) is such 
+that it sticks to the canvas, avoiding spreading of the color due the movements of wheels of the agent.  
  
  
  
-IMG_19 browsed Rangoli  
-IMG_20 edge detected Rangoli 
+Fig.7(a)browsed Rangoli  
+Fig.7 (b)edge detected Rangoli 
  
  
-Comparison between layer 1 and layer 3 can be easily being seen in figure 7(c). Red color shows the actual painting where as white color shows the remaining one. Figure 7(d) shows completion of the task as entire edge detected image became red. 
+Comparison between layer 1 and layer 3 can be easily being seen in figure 7(c). Red color shows the actual painting where as white color shows the 
+remaining one. Figure 7(d) shows completion of the task as entire edge detected image became red. 
  
-IMG_21 partial complete painting 
  
-IMG_22 fully complete painting 
+6 
+ 
+ 
+Fig.7 (c)partial complete painting 
+ 
+Fig.7 (c)fully complete painting
+
+### REFERENCES 1:
+1.	https://www.youtube.com/watch?v=W8Rcg6lYPcU
+2.	https://www.youtube.com/watch?v=f0ASGn7V-E8
+3.	http://www.arduino.cc/en/Main/ArduinoBoardUno
+4.	http://www.arduino.cc/en/Tutorial/HomePage
+ 
 
 
-##  REFERENCES: 
+##  REFERENCES 2: 
  
 1.  Rangoli website. [Online]. Available from URL: http://en.wikipedia.org/wiki/Rangoli, accessed on 12
 th
