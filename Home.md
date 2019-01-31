@@ -99,21 +99,28 @@ AIM: To make a robot which can draw simple shapes on the floor
 ## LIST OF COMPONENTS:
 ### 1: Arduino UNO
 ![IMG 1](https://lh5.googleusercontent.com/_MVmJGxq2VcGjPmG2inL36D6_DFls6Vho6tdJtDfcPoy63-ZNdGsDstc58HLDQvhka3VB-iR-g_-342oaz1zQwPfY8Nwvx0rRAIvWF004W6QeVTLTU-EET90H8ZLMU8lPLXcbbM)
+img.7
 ### 2: H-Bridge L298
 [IMG 2](https://lh5.googleusercontent.com/u8F9e8Vf98NsGn9QHZ7pD4gzkuotfzUsw3noN3J7ymjAEaCQ6CklQzSaQADZGlh_5Ev9iTCVtreIjJWqfUi3YJ8nIROlaNYZXEsKSA9kn32QVIbxu5ydIUaC6oq27f6SqRXKamQ)
+img.8
 ### 3: 2200 mAh Battery
 ![IMAG 3](https://lh4.googleusercontent.com/2Kc8HtaBjQxr_2FHfArEmR8jor0k1hRtwgRK0f0XNpBFxpmpTEkDL0Rd-4oh1Ore5Rons7ddEjs6Pz0JIpsL_NG8plvLYSkn-CHrR3rM105vA6ktcdMi0yCIGw1LhIlJH-aFsuY)
+img.9
 ### 3: Caster wheel
 ![IMAG 4](https://lh6.googleusercontent.com/vS6SVLq8Fv8C_HFTONT29HQGzUmZ0zexwbC8XeK7wHjGSHDlmzcnWxxgPCqDDKYMZ6KxEIaNdQXKGmNAa5hAhtmFfZncdJ0STo-yfILwia-O1mO51MAyNjuouXqcJerktcFbSDs)
+img.10
 ### 4: Robot Mount
 ![IMAG 4](https://lh5.googleusercontent.com/tjbUyerklKJA1GsJwg6_8g7c0WukZfLknFHyBroKezGkl38NTlh8Iz4F2YaHqKU2_uLiynOd85A47M4hNOkpgxOfqOw0Tr_ZierFfXIw1uXqbJMHAdY_3mPxcDwMkmLYYiyRNlg)
+img.11
 ### 5: 2 DC motors
 ![IMAG 5](https://lh4.googleusercontent.com/xrF3MaYEa370v2rcFL5gBWx5AwDt9TKNoK2M-oSLeupp8nOKqQWREym2dtKxJPgwAIoUi5Aji5fPM0FAK2l0t5Cysipp4HhT4RkPr9J6ZDEFUgcJ5Lcv__JE6nxcIlX99MqAzHk)
-
+img.12
 ### 6: 1 Servo motor
 ![](http://3.bp.blogspot.com/-be-D2xbU-Ig/VRgQZST5zdI/AAAAAAAAAD8/pZLP58HFtLk/s1600/download.jpg)
+img.13
 ### 8:  Wheels
 ![](https://lh5.googleusercontent.com/I65_4arV6pF-oEkWnAa_vxKCX7mEFz7BxJnJBD1kSrfz2k1I4lW9rCEdrZL3q_UgWJdENhG9Eg37riEmKV6WjTb4vEwPq3rQxvrEm9xmWfhp4ikYcstVKqDTxwbX8nRHJzpNSEU)
+img.14
 
 ## SOURCE(S) OF COMPONENTS:
 1.	Lajpat Rai Market, Chandni Chowk
