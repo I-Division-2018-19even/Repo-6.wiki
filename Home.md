@@ -5,21 +5,21 @@ The existing solutions of the problem are:
 A machine to draw Rangavalli/Rangoli which is an art form from India in which patterns are created on the floor using materials such as colored rice, dry flour, colored sand or flower petals.
 ### Sketch
 ![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mainFrame.jpg)
-IMG.1
+IMG_1.
 
 ![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg)
 
-IMG.2
+IMG_2.
 
 ## Dicussion and Brainstorming
 
 ![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/crossOver.png)
-IMG.3
+IMG_3.
 
 The Rangavalli  is the machine which is designed to work outdoor on field, so the machine should be as sturdy as possible. While making the Rangavalli the accuracy of the mechanism can be in the range of 5 to 7 mm. Previously we have decided use XY mechanism which is very accurate and uses two stepper motors, which in terms eases the programming and troubleshooting as well. By looking at the diagram which is included above is the red circle indicates the crossover of the timing belt which may cause the error.
 
 ![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mtm%20error_1.jpg)
-IMG.4
+IMG_4.
 
 When edited the configuration file of the Marlin firmware and uploaded in to our RAMBo board; at the first run an error was observed.. Error is saying
 
@@ -31,7 +31,7 @@ Below is the 3D cad Model of the cycloid mechanism
 
 ![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg)
 
-img.5
+IMG_5.
 
 Rangoli Extruder
  
@@ -39,7 +39,7 @@ Rangoli Extruder
 RAMBo ports
 
 ![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/Rambo-conn-all.jpg)
-img.6
+IMG_6.
 
 RAMBo Features
 Logic
@@ -47,8 +47,7 @@ Logic
 •	Crystals for both usb and mcu (timing accurate to 10ppm)
 •	4 Thermistor jacks
 •	All extra pins broken out on both processors (allows using the 32u2 for LUFA AVR programmer, etc.)
-•	2 channel SDRAMPS compatible SPI breakout
-Motor Drivers
+•	2 channel SDRAMPS compatible SPI breakout Motor Drivers
 •	5 A4982 1/16th microstep motor drivers (A4984 1/8th prior to v1.1) (2 connectors on Z for Prusa Mendel and other dual Z printer designs)
 •	Digital Trimpot for stepper current control
 •	Current limit on driver IC VCC to prevent permanent latchup
@@ -104,28 +103,28 @@ AIM: To make a robot which can draw simple shapes on the floor
 ## LIST OF COMPONENTS:
 ### 1: Arduino UNO
 ![IMG 1](https://lh5.googleusercontent.com/_MVmJGxq2VcGjPmG2inL36D6_DFls6Vho6tdJtDfcPoy63-ZNdGsDstc58HLDQvhka3VB-iR-g_-342oaz1zQwPfY8Nwvx0rRAIvWF004W6QeVTLTU-EET90H8ZLMU8lPLXcbbM)
-img.7
+IMG_7.
 ### 2: H-Bridge L298
 [IMG 2](https://lh5.googleusercontent.com/u8F9e8Vf98NsGn9QHZ7pD4gzkuotfzUsw3noN3J7ymjAEaCQ6CklQzSaQADZGlh_5Ev9iTCVtreIjJWqfUi3YJ8nIROlaNYZXEsKSA9kn32QVIbxu5ydIUaC6oq27f6SqRXKamQ)
-img.8
+IMG_8.
 ### 3: 2200 mAh Battery
 ![IMAG 3](https://lh4.googleusercontent.com/2Kc8HtaBjQxr_2FHfArEmR8jor0k1hRtwgRK0f0XNpBFxpmpTEkDL0Rd-4oh1Ore5Rons7ddEjs6Pz0JIpsL_NG8plvLYSkn-CHrR3rM105vA6ktcdMi0yCIGw1LhIlJH-aFsuY)
-img.9
+IMG_9.
 ### 3: Caster wheel
 ![IMAG 4](https://lh6.googleusercontent.com/vS6SVLq8Fv8C_HFTONT29HQGzUmZ0zexwbC8XeK7wHjGSHDlmzcnWxxgPCqDDKYMZ6KxEIaNdQXKGmNAa5hAhtmFfZncdJ0STo-yfILwia-O1mO51MAyNjuouXqcJerktcFbSDs)
-img.10
+IMG_10.
 ### 4: Robot Mount
 ![IMAG 4](https://lh5.googleusercontent.com/tjbUyerklKJA1GsJwg6_8g7c0WukZfLknFHyBroKezGkl38NTlh8Iz4F2YaHqKU2_uLiynOd85A47M4hNOkpgxOfqOw0Tr_ZierFfXIw1uXqbJMHAdY_3mPxcDwMkmLYYiyRNlg)
-img.11
+IMG_11.
 ### 5: 2 DC motors
 ![IMAG 5](https://lh4.googleusercontent.com/xrF3MaYEa370v2rcFL5gBWx5AwDt9TKNoK2M-oSLeupp8nOKqQWREym2dtKxJPgwAIoUi5Aji5fPM0FAK2l0t5Cysipp4HhT4RkPr9J6ZDEFUgcJ5Lcv__JE6nxcIlX99MqAzHk)
-img.12
+IMG_12.
 ### 6: 1 Servo motor
 ![](http://3.bp.blogspot.com/-be-D2xbU-Ig/VRgQZST5zdI/AAAAAAAAAD8/pZLP58HFtLk/s1600/download.jpg)
-img.13
+IMG_13.
 ### 8:  Wheels
 ![](https://lh5.googleusercontent.com/I65_4arV6pF-oEkWnAa_vxKCX7mEFz7BxJnJBD1kSrfz2k1I4lW9rCEdrZL3q_UgWJdENhG9Eg37riEmKV6WjTb4vEwPq3rQxvrEm9xmWfhp4ikYcstVKqDTxwbX8nRHJzpNSEU)
-img.14
+IMG_14.
 
 ## SOURCE(S) OF COMPONENTS:
 1.	Lajpat Rai Market, Chandni Chowk
@@ -147,7 +146,7 @@ Also we'll ensure that the robot does not smudge the rangoli when it is moving.
 1.	Arduino IDE
 2.	Soldering kit
 ![](http://1.bp.blogspot.com/-wSH5-uQlTjw/VUNBHvhJ2II/AAAAAAAAAE0/QIFdUu6nK5g/s1600/20150501_141455.jpg)
-img.15
+IMG_15.
 
 LESSONS LEARNT
 1) We learnt how to use a lipo battery properly.
@@ -170,7 +169,11 @@ an interactive and fun way to learn shapes, alphabets and serve as an extremely 
 
 
 # 3.SMART STRUCTURE FOR AUTOMATED RANGOLI
-AIM: To make a robot which can draw simple shapes on the floor
+AIM: To make a robot which can draw rangoli designs on the floor
+
+![IMG_16](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig2/AS:391394230325250@1470327064111/Haptic-device-agent.png)
+
+IMG_16.
 ## SETUP EXPLANATION:  
  
 The best part of this system is its interactive behavior with the haptic device which is carried out using optical sensor for feedback. This feedback is processed and passed to Arduino placed on the agent through wireless medium for controlling the movement of the agent. Arduino is an open-source physical computing platform based on a simple microcontroller board, and a development environment for writing software for the board. It is easy to implement, has a simple structure with huge functionality. In this system Arduino UNO board is used. Arduino is connected to a wireless device ZigBee for receiving signal from the system through ZigBee shield. For the movement of agent Johnson geared wheels having 7inches by 6 inches dimension is used, the agent is significantly denoted by a glowing LED on center of the sprinkler in order to distinguish it from any other object in the vicinity of the camera. Johnson geared wheels are controlled by Arduino through Dual H-Bridge which accepts standard TTL logic levels and drive inductive loads such as motors. The Arduino is programmed to control the movement of the agent and for spraying color shown in figure.5 
@@ -185,9 +188,9 @@ system. A flowchart is depicted below in figure 3 which explains the processing 
  
 The  system  is  designed  to  perform  traditional  painting  using  open  source  framework  with  contemporary  tools  to  create  human  drawing environment like situation. The flowchart for accomplishing such task is explained below, 
 
-![IMG_16](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig3/AS:391394230325251@1470327064153/Flowchart-of-the-system.png)
+![IMG_17](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig3/AS:391394230325251@1470327064153/Flowchart-of-the-system.png)
 
-IMG_16.
+IMG_17.
 Flowchart of the system 
  
 ### SYSTEM ARCHITECTURE: 
