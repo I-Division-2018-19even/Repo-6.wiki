@@ -93,7 +93,6 @@ RAMBo	CNC controller	1	₹7,500.00	http://www.ebay.in/itm/321311390969?aff_sourc
 
 
 
-
 # 2 Rangoli making Robot  
 AIM: To make a robot which can draw simple shapes on the floor
 ## LIST OF COMPONENTS:
@@ -203,7 +202,34 @@ Fig.7 (c)partial complete painting
  
 Fig.7 (c)fully complete painting
 
-### REFERENCES 1:
+### references 1:
+•	RAMBo Wiki
+
+•	Marlin Firmware
+
+•	RAMBo firmwaress
+
+•	Download Marlin from github
+
+•	Importance of Rangoli
+
+•	Secret behind Rangoli
+
+•	Why do Indians draw Rangoli – Scientific Reason
+
+•	How to bend Acrylic
+
+•	Configuration.h - Marlin as per Rangavalli
+
+•	bearingHousing.cdr
+
+•	motorClamp.cdr
+
+•	newMotorClamp.cdr
+
+
+
+### REFERENCES 2:
 1.	https://www.youtube.com/watch?v=W8Rcg6lYPcU
 2.	https://www.youtube.com/watch?v=f0ASGn7V-E8
 3.	http://www.arduino.cc/en/Main/ArduinoBoardUno
@@ -211,7 +237,7 @@ Fig.7 (c)fully complete painting
  
 
 
-##  REFERENCES 2: 
+##  REFERENCES 3: 
  
 1.  Rangoli website. [Online]. Available from URL: http://en.wikipedia.org/wiki/Rangoli, accessed on 12
 th
