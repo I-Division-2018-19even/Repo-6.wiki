@@ -103,28 +103,26 @@ AIM: To make a robot which can draw simple shapes on the floor
 ## LIST OF COMPONENTS:
 ### 1: Arduino UNO
 ![IMG 1](https://lh5.googleusercontent.com/_MVmJGxq2VcGjPmG2inL36D6_DFls6Vho6tdJtDfcPoy63-ZNdGsDstc58HLDQvhka3VB-iR-g_-342oaz1zQwPfY8Nwvx0rRAIvWF004W6QeVTLTU-EET90H8ZLMU8lPLXcbbM)
-IMG_7.
-### 2: H-Bridge L298
-[IMG 2](https://lh5.googleusercontent.com/u8F9e8Vf98NsGn9QHZ7pD4gzkuotfzUsw3noN3J7ymjAEaCQ6CklQzSaQADZGlh_5Ev9iTCVtreIjJWqfUi3YJ8nIROlaNYZXEsKSA9kn32QVIbxu5ydIUaC6oq27f6SqRXKamQ)
-IMG_8.
+img.7
 ### 3: 2200 mAh Battery
 ![IMAG 3](https://lh4.googleusercontent.com/2Kc8HtaBjQxr_2FHfArEmR8jor0k1hRtwgRK0f0XNpBFxpmpTEkDL0Rd-4oh1Ore5Rons7ddEjs6Pz0JIpsL_NG8plvLYSkn-CHrR3rM105vA6ktcdMi0yCIGw1LhIlJH-aFsuY)
-IMG_9.
+img.8
 ### 3: Caster wheel
 ![IMAG 4](https://lh6.googleusercontent.com/vS6SVLq8Fv8C_HFTONT29HQGzUmZ0zexwbC8XeK7wHjGSHDlmzcnWxxgPCqDDKYMZ6KxEIaNdQXKGmNAa5hAhtmFfZncdJ0STo-yfILwia-O1mO51MAyNjuouXqcJerktcFbSDs)
-IMG_10.
+img.9
 ### 4: Robot Mount
 ![IMAG 4](https://lh5.googleusercontent.com/tjbUyerklKJA1GsJwg6_8g7c0WukZfLknFHyBroKezGkl38NTlh8Iz4F2YaHqKU2_uLiynOd85A47M4hNOkpgxOfqOw0Tr_ZierFfXIw1uXqbJMHAdY_3mPxcDwMkmLYYiyRNlg)
-IMG_11.
+img.10
 ### 5: 2 DC motors
 ![IMAG 5](https://lh4.googleusercontent.com/xrF3MaYEa370v2rcFL5gBWx5AwDt9TKNoK2M-oSLeupp8nOKqQWREym2dtKxJPgwAIoUi5Aji5fPM0FAK2l0t5Cysipp4HhT4RkPr9J6ZDEFUgcJ5Lcv__JE6nxcIlX99MqAzHk)
-IMG_12.
+img.11
 ### 6: 1 Servo motor
 ![](http://3.bp.blogspot.com/-be-D2xbU-Ig/VRgQZST5zdI/AAAAAAAAAD8/pZLP58HFtLk/s1600/download.jpg)
-IMG_13.
+img.12
+
 ### 8:  Wheels
 ![](https://lh5.googleusercontent.com/I65_4arV6pF-oEkWnAa_vxKCX7mEFz7BxJnJBD1kSrfz2k1I4lW9rCEdrZL3q_UgWJdENhG9Eg37riEmKV6WjTb4vEwPq3rQxvrEm9xmWfhp4ikYcstVKqDTxwbX8nRHJzpNSEU)
-IMG_14.
+img.13
 
 ## SOURCE(S) OF COMPONENTS:
 1.	Lajpat Rai Market, Chandni Chowk
@@ -146,7 +144,7 @@ Also we'll ensure that the robot does not smudge the rangoli when it is moving.
 1.	Arduino IDE
 2.	Soldering kit
 ![](http://1.bp.blogspot.com/-wSH5-uQlTjw/VUNBHvhJ2II/AAAAAAAAAE0/QIFdUu6nK5g/s1600/20150501_141455.jpg)
-IMG_15.
+img.14
 
 LESSONS LEARNT
 1) We learnt how to use a lipo battery properly.
@@ -173,7 +171,7 @@ AIM: To make a robot which can draw rangoli designs on the floor
 
 ![IMG_16](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig2/AS:391394230325250@1470327064111/Haptic-device-agent.png)
 
-IMG_16.
+img.15
 ## SETUP EXPLANATION:  
  
 The best part of this system is its interactive behavior with the haptic device which is carried out using optical sensor for feedback. This feedback is processed and passed to Arduino placed on the agent through wireless medium for controlling the movement of the agent. Arduino is an open-source physical computing platform based on a simple microcontroller board, and a development environment for writing software for the board. It is easy to implement, has a simple structure with huge functionality. In this system Arduino UNO board is used. Arduino is connected to a wireless device ZigBee for receiving signal from the system through ZigBee shield. For the movement of agent Johnson geared wheels having 7inches by 6 inches dimension is used, the agent is significantly denoted by a glowing LED on center of the sprinkler in order to distinguish it from any other object in the vicinity of the camera. Johnson geared wheels are controlled by Arduino through Dual H-Bridge which accepts standard TTL logic levels and drive inductive loads such as motors. The Arduino is programmed to control the movement of the agent and for spraying color shown in figure.5 
@@ -190,7 +188,7 @@ The  system  is  designed  to  perform  traditional  painting  using  open  sour
 
 ![IMG_17](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig3/AS:391394230325251@1470327064153/Flowchart-of-the-system.png)
 
-IMG_17.
+img.16
 Flowchart of the system 
  
 ### SYSTEM ARCHITECTURE: 
