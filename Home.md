@@ -204,7 +204,7 @@ Fig.7 (c)partial complete painting
  
 Fig.7 (c)fully complete painting
 
-### REFERENCES 1:
+### REFERENCES 2:
 1.	https://www.youtube.com/watch?v=W8Rcg6lYPcU
 2.	https://www.youtube.com/watch?v=f0ASGn7V-E8
 3.	http://www.arduino.cc/en/Main/ArduinoBoardUno
@@ -212,7 +212,7 @@ Fig.7 (c)fully complete painting
  
 
 
-##  REFERENCES 2: 
+##  REFERENCES 3: 
  
 1.  Rangoli website. [Online]. Available from URL: http://en.wikipedia.org/wiki/Rangoli, accessed on 12
 th
