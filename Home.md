@@ -142,6 +142,8 @@ Also we'll ensure that the robot does not smudge the rangoli when it is moving.
 1.	Arduino IDE
 2.	Soldering kit
 ![](http://1.bp.blogspot.com/-wSH5-uQlTjw/VUNBHvhJ2II/AAAAAAAAAE0/QIFdUu6nK5g/s1600/20150501_141455.jpg)
+img.15
+
 LESSONS LEARNT
 1) We learnt how to use a lipo battery properly.
 2) We learnt how an h bridge works and how to use an h bridge properly.
