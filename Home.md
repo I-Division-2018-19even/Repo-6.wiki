@@ -197,21 +197,8 @@ Flowchart of the system
  
 ### RESULT & EXPERIMENTS 
  
-In this experiment we used haptic device with a sprinkler surmounted on it to draw the Rangoli. An image of Rangoli was given as input to the system. The figure 7(a) shows browsed image of Rangoli, figure 7(b) shows edge detected image, figure 7(c) shows partial coloring by the agent and finally figure 7(d) shows complete painting by the agent respectively. During the experiments the color used in this painting (i.e. blue) is such that it sticks to the canvas, avoiding spreading of the color due the movements of wheels of the agent.  
+In this experiment we used haptic device with a sprinkler surmounted on it to draw the Rangoli. An image of Rangoli was given as input to the system. During the experiments the color used in this painting is such that it sticks to the canvas, avoiding spreading of the color due the movements of wheels of the agent.  
  
- 
- 
-Fig.7(a)browsed Rangoli  
-Fig.7 (b)edge detected Rangoli 
- 
- 
-Comparison between layer 1 and layer 3 can be easily being seen in figure 7(c). Red color shows the actual painting where as white color shows the remaining one. Figure 7(d) shows completion of the task as entire edge detected image became red. 
-  
- 
-Fig.7 (c)partial complete painting 
- 
-Fig.7 (c)fully complete painting
-
 ### references 1:
 •	RAMBo Wiki
 
