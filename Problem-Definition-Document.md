@@ -32,3 +32,9 @@
 1.|Based on the observation made it should be comfortable to use|user friendly|
 2.|It should not cause any harm to the user|should be safe|
 
+## Design objectives
+
+1. Machine must be made safe. (Should not harm the user.)
+2. Machine must be affordable.(Less cost,low maintenance.)
+3. Machine must be user friendly.(Easy to use.)
+4. It should portable.(Easy to carry.)
