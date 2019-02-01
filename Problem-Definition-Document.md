@@ -7,15 +7,23 @@
 
 Questions|Answers|category
 -|-|-
-1.What should be the budget?|||
-2.What should be the size and weight of the machine?|||
-3.What kind of Rangoli designs are needed?|||
-4.Should it work on battery or electricity?|||
-5.Should it be automatic or semiautomatic?|||
-6.How many colours are to be taken?|||
-7.What is the time limit for the completion of rangoli?|||
-8.Should it store the rangoli powder?|||
+1.What should be the budget?|4000||
+2.What should be the size of the machine?|||
+3.What should be the weight of the machine?|Less than 5kg||
+4.How many designs should it be able to draw?|2||
+5.Should it be automatic or semiautomatic?|automatic||
+6.How many colours are to be taken?|3 colours||
+7.What is the time limit for the completion of rangoli?|5 minutes||
+8.Should it store the rangoli powder?|yes||
 9.What should be the size of the rangoli?|||
+10.Do you want the machine to be portable?|yes||
+11.What should be the thickness of the rangoli drawn?|||
+12.Should the process termination be indicated?|yes||
+13.What kind of Rangoli designs are needed?|Circle and square||
+14.What should it be the speed at which the rangoli's are drawn?|5 min||
+
+ 
+
 
 ## Following was the information obtained through basic research and customer interaction
 
