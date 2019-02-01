@@ -42,5 +42,9 @@
 
 ## Pair-wise Comparison Chart
 
-### Goals|Safety|user friendly|cost efficiency|portable
--|-|-|-|-|
+Goals|Safety|user friendly|cost efficient|portable|score
+-|-|-|-|-|-|
+Safety|***|||||
+user friendly||***||||
+cost efficient|||***||
+portable||||***|
