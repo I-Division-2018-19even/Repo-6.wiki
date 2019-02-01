@@ -43,7 +43,7 @@
 
 Goals|Safety|user friendly|cost efficient|portable|score
 -|-|-|-|-|-|
-Safety|***|||||
-user friendly||***||||
-cost efficient|||***||
-portable||||***|
+Safety|***|1|1|1|3|
+user friendly|0|***|0|1|1|
+cost efficient|0|1|***|1|2|
+portable|0|0|0|***|0|
