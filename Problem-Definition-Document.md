@@ -41,3 +41,6 @@
 4. It should portable.(Easy to carry.)
 
 ## Pair-wise Comparison Chart
+
+Goals|Safety|user friendly|cost efficiency|portable
+-|-|-|-|-|
