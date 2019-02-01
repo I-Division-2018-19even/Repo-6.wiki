@@ -29,3 +29,6 @@ Questions|Answers|category
 
 Observation and from Lit.survey|Requirements
 -|-
+Based on the observation made it should be comfortable to use|user friendly|
+it should noy cause any harm to the user|should be safe|
+
