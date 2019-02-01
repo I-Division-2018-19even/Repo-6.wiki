@@ -27,8 +27,8 @@ Questions|Answers|category
 
 ## Following was the information obtained through basic research and customer interaction
 
-Observation and from Lit.survey|Requirements
--|-
-1.Based on the observation made it should be comfortable to use|user friendly|
-2.It should not cause any harm to the user|should be made safe|
+||Observation and from Lit.survey|Requirements
+|-|-|-
+1.|Based on the observation made it should be comfortable to use|user friendly|
+2.|It should not cause any harm to the user|should be safe|
 
