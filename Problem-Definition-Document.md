@@ -12,10 +12,10 @@ Questions|Answers|category
 3.What should be the weight of the machine?|as low as possible|objective|
 4.How many designs should it be able to draw?|2|constraint|
 5.Should it be automatic or semiautomatic?|automatic|constraint|
-6.How many colours are to be taken?|3 colours||
-7.What is the time limit for the completion of rangoli?|5 minutes||
-8.Should it store the rangoli powder?|yes||
-9.What should be the size of the rangoli?|Less than 2 feet||
+6.How many colours are to be taken?| minimum 3 colours|objective|
+7.What is the time limit for the completion of rangoli?|5 minutes|constraint|
+8.Should it store the rangoli powder?|yes|objective|
+9.What should be the size of the rangoli?|Less than 2 feet|objective|
 10.Do you want the machine to be portable?|yes|objective|
 11.What should be the thickness of the rangoli drawn?|||
 12.Should the process termination be indicated?|yes|constraint|
