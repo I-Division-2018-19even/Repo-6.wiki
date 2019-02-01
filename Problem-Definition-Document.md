@@ -8,14 +8,14 @@
 Questions|Answers|category
 -|-|-
 1.What should be the budget?|Rs. 4000||
-2.What should be the size of the machine?|||
+2.What should be the size of the machine?|2 feet||
 3.What should be the weight of the machine?|Less than 5kg||
 4.How many designs should it be able to draw?|2||
 5.Should it be automatic or semiautomatic?|automatic||
 6.How many colours are to be taken?|3 colours||
 7.What is the time limit for the completion of rangoli?|5 minutes||
 8.Should it store the rangoli powder?|yes||
-9.What should be the size of the rangoli?|||
+9.What should be the size of the rangoli?|Less than 2 feet||
 10.Do you want the machine to be portable?|yes||
 11.What should be the thickness of the rangoli drawn?|||
 12.Should the process termination be indicated?|yes||
@@ -29,6 +29,6 @@ Questions|Answers|category
 
 Observation and from Lit.survey|Requirements
 -|-
-Based on the observation made it should be comfortable to use|user friendly|
-it should noy cause any harm to the user|should be safe|
+1.Based on the observation made it should be comfortable to use|user friendly|
+2.It should not cause any harm to the user|should be made safe|
 
