@@ -17,7 +17,7 @@
 9.|What should be the size of the rangoli?|Less than 2 feet|objective|
 10.|Do you want the machine to be portable?|yes|objective|
 11.|What should be the thickness of the rangoli drawn?|||
-12.|Should the process termination be indicated?|yes|constraint|
+12.|Should the process termination be indicated?|yes|objective|
 13.|What kind of Rangoli designs are needed?|Circle and square|constraint|
 14.|What should it be the speed at which the rangoli's are drawn?|5 min||
 
