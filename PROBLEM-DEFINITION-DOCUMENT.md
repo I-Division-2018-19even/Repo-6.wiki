@@ -35,7 +35,7 @@
 ## Design objectives
 
 1. Machine must be made safe. (Should not harm the user.)
-2. Machine must be affordable.(Less cost,low maintenance.)
+2. Machine must minimum weight.(Less weight,low maintenance.)
 3. Machine must be user friendly.(Easy to use.)
 4. It should portable.(Easy to carry.)
 
@@ -44,6 +44,9 @@
 Goals|Safety|user friendly|cost efficient|portable|score
 -|-|-|-|-|-|
 Safety|***|1|1|1|3|
-user friendly|0|***|0|1|1|
-cost efficient|0|1|***|1|2|
-portable|0|0|0|***|0|
+user friendly|0|***|1|1|2|
+Low weight|0|0|***|0|0|
+portable|0|0|1|***|1|
+
+## Constraints
+1.
