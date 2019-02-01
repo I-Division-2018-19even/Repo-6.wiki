@@ -17,10 +17,6 @@ img.2
 img.3
 
 The Rangavalli  is the machine which is designed to work outdoor on field, so the machine should be as sturdy as possible. While making the Rangavalli the accuracy of the mechanism can be in the range of 5 to 7 mm. Previously we have decided use XY mechanism which is very accurate and uses two stepper motors, which in terms eases the programming and troubleshooting as well. By looking at the diagram which is included above is the red circle indicates the crossover of the timing belt which may cause the error.
-
-![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mtm%20error_1.jpg)
-img.4
-
 When edited the configuration file of the Marlin firmware and uploaded in to our RAMBo board; at the first run an error was observed.. Error is saying
 
 MINTEMP triggered, system stopped! Heater_ID: 0
@@ -43,28 +39,46 @@ img.6
 
 RAMBo Features
 Logic
-•	Arduino MEGA compatible Atmega2560 and Atmega32u2 processors are compatible with all RAMPS class firmware
-•	Crystals for both usb and mcu (timing accurate to 10ppm)
-•	4 Thermistor jacks
-•	All extra pins broken out on both processors (allows using the 32u2 for LUFA AVR programmer, etc.)
-•	2 channel SDRAMPS compatible SPI breakout Motor Drivers
-•	5 A4982 1/16th microstep motor drivers (A4984 1/8th prior to v1.1) (2 connectors on Z for Prusa Mendel and other dual Z printer designs)
-•	Digital Trimpot for stepper current control
-•	Current limit on driver IC VCC to prevent permanent latchup
-•	Microstep mode configured by MCU through firmware (no jumpers needed)
-•	Test points for driver control signals
-•	Step and Direction pins are on their own ports for synchronous movement capability
-•	Extra driver ports broke out for up to 3 additional drivers (some of the motor extension pins are shared with max endstop and a pin allocated for SPI-SS extensions)
-PWM DC outputs (Extruders, Fans, Etc.)
-•	6 outputs
-•	Low resistance mosfets for cool running
-•	Indicator led for each channel
-Power
-•	Three independent power rails for flexible input power configurations
-o	Heated Bed, 15A 12-24V (version earlier than 1.1 limted to 14A 16V due to fuse rating, see rambo_development for hacks)
-o	Extruders and fans, 5A 12-24V (fuse can be exchanged for up to 10A capacity) 10V-26V input voltage
-o	Motors, 5A 12-24V (fuse can be exchanged for up to 10A capacity) 10V-26V input voltage
-•	Built in SMPS for 5V generation
+• Arduino MEGA compatible Atmega2560 and Atmega32u2 processors are compatible with all RAMPS class firmware.
+
+• Crystals for both usb and mcu (timing accurate to 10ppm).
+
+• 4 Thermistor jacks.
+
+• All extra pins broken out on both processors (allows using the 32u2 for LUFA AVR programmer, etc.)
+
+• 2 channel SDRAMPS compatible SPI breakout Motor Drivers.
+
+• 5 A4982 1/16th microstep motor drivers (A4984 1/8th prior to v1.1) (2 connectors on Z for Prusa Mendel and other dual Z printer designs).
+
+• Digital Trimpot for stepper current control.
+
+• Current limit on driver IC VCC to prevent permanent latchup.
+
+• Microstep mode configured by MCU through firmware (no jumpers needed).
+
+• Test points for driver control signals.
+
+• Step and Direction pins are on their own ports for synchronous movement capability.
+
+• Extra driver ports broke out for up to 3 additional drivers (some of the motor extension pins are shared with max endstop and a pin allocated for SPI-SS extensions).
+
+
+• 6 outputs PWM DC outputs (Extruders, Fans, Etc.)
+
+• Low resistance mosfets for cool running.
+
+• Indicator led for each channel.
+
+• Three independent power rails for flexible input power configurations.
+
+• Heated Bed, 15A 12-24V (version earlier than 1.1 limted to 14A 16V due to fuse rating, see rambo_development for hacks).
+
+• Extruders and fans, 5A 12-24V (fuse can be exchanged for up to 10A capacity) 10V-26V input voltage.
+
+• Motors, 5A 12-24V (fuse can be exchanged for up to 10A capacity) 10V-26V input voltage.
+
+• Built in SMPS for 5V generation.
 
 
 ## Materials
@@ -174,10 +188,19 @@ AIM: To make a robot which can draw rangoli designs on the floor
 img.15
 ## SETUP EXPLANATION:  
  
-The best part of this system is its interactive behavior with the haptic device which is carried out using optical sensor for feedback. This feedback is processed and passed to Arduino placed on the agent through wireless medium for controlling the movement of the agent. Arduino is an open-source physical computing platform based on a simple microcontroller board, and a development environment for writing software for the board. It is easy to implement, has a simple structure with huge functionality. In this system Arduino UNO board is used. Arduino is connected to a wireless device ZigBee for receiving signal from the system through ZigBee shield. For the movement of agent Johnson geared wheels having 7inches by 6 inches dimension is used, the agent is significantly denoted by a glowing LED on center of the sprinkler in order to distinguish it from any other object in the vicinity of the camera. Johnson geared wheels are controlled by Arduino through Dual H-Bridge which accepts standard TTL logic levels and drive inductive loads such as motors. The Arduino is programmed to control the movement of the agent and for spraying color shown in figure.5 
- Rangoli to be drawn is first browsed and then it is passed through an edge detection filter for extracting the edges of desired Rangoli. Layer 3 virtually project this edge detected image. The system begins examining starting with one corner then onto the next in a straight manner as it may be. Here supposition is that the canvas will be of square or rectangular shape henceforth examining for the focuses is raster scanning method. 
- while it likewise locates agent’s position at first glance which is projected in layer 4. While scanning, system compares layer1 and Layer3 of the multilayered approach. In the wake of getting agent’s position system sends agent to first spot on Physical Layer or Layer 1. From there onwards the system will begin spraying the color. The sprayed position and sprayed shape is checked by the camera where it is always sending the live status of the depiction to the computer. Computer compares the sprayed image with the desired pattern which helps in keeping track of the working of the 
-system. A flowchart is depicted below in figure 3 which explains the processing of this system. 
+•The best part of this system is its interactive behavior with the haptic device which is carried out using optical sensor for feedback. This feedback is processed and passed to Arduino placed on the agent through wireless medium for controlling the movement of the agent.
+
+• Arduino is an open-source physical computing platform based on a simple microcontroller board, and a development environment for writing software for the board. It is easy to implement, has a simple structure with huge functionality. In this system Arduino UNO board is used.
+
+• Arduino is connected to a wireless device ZigBee for receiving signal from the system through ZigBee shield. For the movement of agent Johnson geared wheels having 7inches by 6 inches dimension is used, the agent is significantly denoted by a glowing LED on center of the sprinkler in order to distinguish it from any other object in the vicinity of the camera.
+
+• Johnson geared wheels are controlled by Arduino through Dual H-Bridge which accepts standard TTL logic levels and drive inductive loads such as motors. The Arduino is programmed to control the movement of the agent and for spraying color shown in figure.5 
+
+• Rangoli to be drawn is first browsed and then it is passed through an edge detection filter for extracting the edges of desired Rangoli. Layer 3 virtually project this edge detected image. The system begins examining starting with one corner then onto the next in a straight manner as it may be. Here supposition is that the canvas will be of square or rectangular shape henceforth examining for the focuses is raster scanning method. 
+
+• while it likewise locates agent’s position at first glance which is projected in layer 4. While scanning, system compares layer1 and Layer3 of the multilayered approach. In the wake of getting agent’s position system sends agent to first spot on Physical Layer or Layer 1. From there onwards the system will begin spraying the color.
+
+• The sprayed position and sprayed shape is checked by the camera where it is always sending the live status of the depiction to the computer. Computer compares the sprayed image with the desired pattern which helps in keeping track of the working of the system. A flowchart is depicted below in figure 3 which explains the processing of this system. 
  
 
  
