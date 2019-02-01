@@ -69,26 +69,26 @@ o	Motors, 5A 12-24V (fuse can be exchanged for up to 10A capacity) 10V-26V input
 
 ## Materials
 
-Sl. No.|Components or Parts used|Specification|Links
--|-|-|-
-1|Stepper Motor|NEMA-17 - 42mm|
-2|Servo Motor|TowerPro SG MicroServo|http://www.amazon.in/TowerPro-SG-Micro-Servo-Motor/dp/B00MT
-3|Linear Bearing|688 Radial Bearing|http://www.ebay.in/itm/121910522468?aff_source=Sok-Google.com
-4|timing belt 6mm|6mm width, 2mm pitch|http://www.amazon.in/E-accexpert-2GT-6mm-Rubber-Opening-Printer/dp/B0141NCUFY?ie=UTF8&keywords=timing%20belt%206mm&qid=1460566928&ref_=sr_1_4&sr=8-4
-5|timing belt pulley|
-6|Stepper Motor Clamp|NEMA-17 compatible|
-7|timing belt and pulley|3d Printer 2 meter GT2 Timing Belt + 2 GT2 pulley ( 20 teeth)|http://www.amazon.in/Printer-meter-Timing-pulley-teeth/dp/B00YRXR1T4?ie=UTF8&keywords=pulley%2020%20teeth&qid=1460567396&ref_=sr_1_2&sr=8-2
-8|Wood Strip Block|
-9|Linear Motion Rod||http://www.amazon.in/s/ref=a9_sc_1?rh=i%3Aaps%2Ck%3Aflexible+couplings&keywords=flexible+couplings&ie=UTF8&qid=1460569982
-10|Stepper Motor Bracket|
-11|Screw M4×8|
-12|Screw M4×14|
-13|Srew M4×30|
-14|Nut M4|
-15|Headless Set Screw M3x5|
-16|Countersunk Screw M3x8|
-17|RAMBo|CNC controller|http://www.ebay.in/itm/321311390969?aff_source=Sok-Goog
-18|12V 5A SMPS||http://www.ebay.in/itm/121926133252?aff_source=Sok-Goog
+Sl. No.|Components or Parts used|Specification|Cost|Links
+-|-|-|-|-
+1|Stepper Motor|NEMA-17 - 42mm|1,380.00
+2|Servo Motor|TowerPro SG MicroServo|190.00|http://www.amazon.in/TowerPro-SG-Micro-Servo-Motor/dp/B00MT
+3|Linear Bearing|688 Radial Bearing|329.00|http://www.ebay.in/itm/121910522468?aff_source=Sok-Google.com
+4|timing belt 6mm|6mm width, 2mm pitch|730.00|http://www.amazon.in/E-accexpert-2GT-6mm-Rubber-Opening-Printer/dp/B0141NCUFY?ie=UTF8&keywords=timing%20belt%206mm&qid=1460566928&ref_=sr_1_4&sr=8-4
+5|timing belt pulley||1,160.00|
+6|Stepper Motor Clamp|NEMA-17 compatible|be designed in house|
+7|timing belt and pulley|3d Printer 2 meter GT2 Timing Belt + 2 GT2 pulley ( 20 teeth)|1,160.00|http://www.amazon.in/Printer-meter-Timing-pulley-teeth/dp/B00YRXR1T4?ie=UTF8&keywords=pulley%2020%20teeth&qid=1460567396&ref_=sr_1_2&sr=8-2
+8|Wood Strip Block||250.00|
+9|Linear Motion Rod||1,000.00|http://www.amazon.in/s/ref=a9_sc_1?rh=i%3Aaps%2Ck%3Aflexible+couplings&keywords=flexible+couplings&ie=UTF8&qid=1460569982
+10|Stepper Motor Bracket||be designed in house|
+11|Screw M4×8||50.00|
+12|Screw M4×14||50.00|
+13|Srew M4×30||20.00|
+14|Nut M4||50.00|
+15|Headless Set Screw M3x5||40.00
+16|Countersunk Screw M3x8||45.00
+17|RAMBo|CNC controller|7,500.00|http://www.ebay.in/itm/321311390969?aff_source=Sok-Goog
+18|12V 5A SMPS||450|http://www.ebay.in/itm/121926133252?aff_source=Sok-Goog
 
 
 
