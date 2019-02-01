@@ -49,4 +49,8 @@ Low weight|0|0|***|0|0|
 portable|0|0|1|***|1|
 
 ## Constraints
-1.
+1.Cost of the machine should not exceed 4000
+
+2.It should be fully automatic
+
+3.The drawing of rangoli should complete within 5 minutes
