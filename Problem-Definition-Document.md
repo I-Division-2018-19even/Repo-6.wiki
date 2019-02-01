@@ -7,7 +7,7 @@
 
 Questions|Answers|category
 -|-|-
-1.What should be the budget?|4000||
+1.What should be the budget?|Rs. 4000||
 2.What should be the size of the machine?|||
 3.What should be the weight of the machine?|Less than 5kg||
 4.How many designs should it be able to draw?|2||
