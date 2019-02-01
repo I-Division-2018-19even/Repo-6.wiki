@@ -41,7 +41,7 @@
 
 ## Pair-wise Comparison Chart
 
-Goals|Safety|user friendly|cost efficient|portable|score
+Goals|Safety|user friendly|Low weight|portable|score
 -|-|-|-|-|-|
 Safety|***|1|1|1|3|
 user friendly|0|***|1|1|2|
