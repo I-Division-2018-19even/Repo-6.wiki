@@ -50,6 +50,10 @@ portable|0|0|1|***|1|
 
 4. It should portable.(Easy to carry.)
 
+Problem definition version 1.1
+ A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot 
+
+
 ## Constraints
 1.Cost of the machine should not exceed 4000
 
