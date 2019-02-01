@@ -50,8 +50,9 @@ portable|0|0|1|***|1|
 
 4. It should portable.(Easy to carry.)
 
-Problem definition version 1.1
- A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot 
+### Problem definition version 1.1
+ 
+A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should be safe, should have minimum weight should be user friendly and should be portable.
 
 
 ## Constraints
@@ -60,6 +61,11 @@ Problem definition version 1.1
 2.It should be fully automatic
 
 3.The drawing of rangoli should complete within 5 minutes
+
+### Problem definition version 1.2
+
+A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should be safe, should have minimum weight, should be user friendly and should be portable. The cost of machine should not exceed 4000, it should be fully automatic and the drawind of rangoli should complete within 5 minutes
+
 
 ## Functions
 
