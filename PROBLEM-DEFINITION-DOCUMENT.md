@@ -14,7 +14,7 @@
 6.|What should be the thickness of the rangoli drawn?|normal|objective|
 7.|Should it take less time than manual drawing?|yes|objective|
 8.|What should be the budget?|Rs. 4000|constraint| 
-9.|How many designs should it be able to draw?|2|constraint|
+9.|How many colours should it be able to store?|4 to 5 |constraint|
 10.|Should it be automatic or semiautomatic?|automatic|constraint|
 11.|What is the time limit for the completion of rangoli?|5 minutes|constraint|
 12.|How many Rangoli designs it should draw?|minimum 3 designs|constraint|
@@ -57,7 +57,7 @@ A boy in a upcoming rangoli competition wants to show his talent of creating ran
 
 
 ## Constraints
-1.Cost of the machine should not exceed 4000
+1.Cost of the machine should not exceed 4000/-
 
 2.It should be fully automatic
 
@@ -65,6 +65,17 @@ A boy in a upcoming rangoli competition wants to show his talent of creating ran
 
 ### Problem definition version 1.2
 
-A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should be safe, should have minimum weight, should be user friendly and should be portable. The cost of machine should not exceed 4000, it should be fully automatic and the drawind of rangoli should complete within 5 minutes
+A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should be safe, should have minimum weight, must be user friendly and portable. The cost of machine do not exceed 4000/-, it should be fully automatic and the drawing of rangoli should complete within 5 minutes.
+
+## Functions
+1. User should able to select rangoli pattern.
+2. Machine should be able to sketch the pattern.
+3.Machine should indicate the process termination.
+
+### Problem definition version 1.3
+
+A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should be safe, have minimum weight, must be user friendly and portable. The cost of machine do not exceed 4000/-and user should select the design pattern and automatically it should draw a rangoli design which is inserted by the user within 5 minutes and machine able to indicate the process termination. 
+
+
 
 
