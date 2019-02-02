@@ -6,10 +6,10 @@
 
 ||Questions|Answers|category
 |-|-|-|-
-1.|What should be the weight of the machine?|as low as possible|objective|
-2.|How many colours are to be taken?| minimum 3 colours|objective|
+1.|What should be the weight of the machine?|less than 4 kg|constraint|
+2.|How many colours are to be taken?| minimum 3 colours|constraint|
 3.|Should it store the rangoli powder?|yes|objective|
-4.|What should be the size of the rangoli?|Less than 2 feet|objective|
+4.|What should be the size of the rangoli?|Less than 2*2 feet|constraint|
 5.|Do you want the machine to be portable?|yes|objective|
 6.|What should be the thickness of the rangoli drawn?|normal|objective|
 7.|Should it take less time than manual drawing?|yes|objective|
