@@ -41,7 +41,9 @@ RAMBo pcb diagram.
 SI.NO.|COMPONENTS OR PARTS USED|SPECIFICATION|COST|LINKS|
 -|-|-|-|-|
 1.|stepper motor|NEMA-17-41mm|1,380.00||
-2.|servo motor|TowerPro SG MicroServo|190.00| http://www.amazon.in/TowerPro-SG-Micro-
+2.|servo motor|TowerPro SG MicroServo|190.00| http://www.amazon.in/TowerPro-SG-Micro-Servo-Motor/dp/B00MT
+3.|Linear Bearing|688 Radial Bearing|329.00|http://wwww.ebey.in/itm/121910522468?aff_source=Sok-Google.com
+4.|timing belt 6mm|6mm width, 2mm pitch|730.00|http://www.amazon.in/E-accexpert-2GT-6mm-Rubber-Opening-Printer/dpB0141NCUFY? 
 
 ### 2.Rangoli Making Robot
 
