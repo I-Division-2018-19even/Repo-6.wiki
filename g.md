@@ -38,6 +38,11 @@ RAMBo pcb diagram.
  
 ## MATERIALS USED:
 
+SI.NO.|COMPONENTS OR PARTS USED|SPECIFICATION|COST|LINKS|
+-|-|-|-|-|
+1.|stepper motor|NEMA-17-41mm|1,380.00||
+2.|servo motor|TowerPro SG MicroServo|190.00| http://www.amazon.in/TowerPro-SG-Micro-
+
 ### 2.Rangoli Making Robot
 
 AIM:To make a robot which can draw simple shapes on the floor.
