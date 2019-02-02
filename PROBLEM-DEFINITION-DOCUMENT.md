@@ -14,13 +14,12 @@
 6.|What should be the thickness of the rangoli drawn?|normal|objective|
 7.|Should it take less time than manual drawing?|yes|objective|
 8.|What should be the budget?|Rs. 4000|constraint| 
-9.|How many colours should it be able to store?|4 to 5 |constraint|
-10.|Should it be automatic or semiautomatic?|automatic|constraint|
-11.|What is the time limit for the completion of rangoli?|5 minutes|constraint|
-12.|How many Rangoli designs it should draw?|minimum 3 designs|constraint|
-13.|What is the role of user?|User should able to select rangoli pattern|function|
-14.|What is the interaction of machine with the code?|It should be able to sketch the pattern inserted in the code|function|
-15.|Should the process termination to be indicated?|yes|function|
+9.|Should it be automatic or semiautomatic?|automatic|constraint|
+10.|What is the time limit for the completion of rangoli?|5 minutes|constraint|
+11.|How many Rangoli designs it should draw?|minimum 3 designs|constraint|
+12.|What is the role of user?|User should able to select rangoli pattern|function|
+13.|What is the interaction of machine with the code?|It should be able to sketch the pattern inserted in the code|function|
+14.|Should the process termination to be indicated?|yes|function|
 
  
 
