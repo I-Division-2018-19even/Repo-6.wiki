@@ -31,6 +31,8 @@ img.2
 RAMBo pcb diagram.
 
  below is the 3D cad Model of the cycloid mechanism.
+
+![](![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg)  img.4)
  
 ## MATERIALS USED:
 
