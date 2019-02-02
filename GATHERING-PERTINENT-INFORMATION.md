@@ -23,20 +23,22 @@ img.1
 ![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg)
 img.2
 
+## Building the Machine
 
-
-
-RAMBo pcb diagram.
-
-![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/Rambo-conn-all.jpg)
-
-img.3
-
- below is the 3D cad Model of the cycloid mechanism.
+Below is the 3D cad Model of the cycloid mechanism.
 
 ![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg)  
 
+img.3
+
+
+### RAMBo pcb diagram.
+
+![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/Rambo-conn-all.jpg)
+
 img.4
+
+ 
  
 ## MATERIALS USED:
 
@@ -63,7 +65,7 @@ SI.NO.|COMPONENTS OR PARTS USED|SPECIFICATION|COST|LINKS|
 
 
 
-## 2.RANGOLI MAKING ROBOT
+## 2. RANGOLI MAKING ROBOT
 
 AIM:To make a robot which can draw simple shapes on the floor.
 
