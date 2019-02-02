@@ -67,13 +67,3 @@ A boy in a upcoming rangoli competition wants to show his talent of creating ran
 A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should be safe, should have minimum weight, should be user friendly and should be portable. The cost of machine should not exceed 4000, it should be fully automatic and the drawind of rangoli should complete within 5 minutes
 
 
-## Functions
-
-1. Machine should be made safe
-
-2. Machine should be designed such that it has minimum weight
-
-3. Machine should be designed such a way that it should be user friendly and requires low maintenance
-
-4. machine should be made such a way that it should be easy to carry 
-
