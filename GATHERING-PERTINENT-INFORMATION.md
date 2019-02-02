@@ -8,12 +8,13 @@
 
 
 ## Existing Solutions 
-the existing solutions of the problems are:
+The existing solutions of the problems are:
+
 ## 1.Rangavalli
 
- WORKING:
+WORKING:
 
- * The rangavalli is the machine which design to work outdoor on field,so the machine should be as steady as possible.while making the rangavalli the accuracy of the mechanism of the machine can be in the range 5 to 7mm.previously they have decided to use XY mechanism which is very accurate and uses two stepper motors,which in terms eases the programming and trouble shooting as well. 
+* The rangavalli is the machine which is designed to work outdoor on field, so the machine should be as steady as possible. While making the rangavalli the accuracy of the mechanism of the machine can be in the range 5 to 7 mm. Previously they had decided to use XY mechanism which is very accurate and uses two stepper motors, which in terms eases the programming and trouble shooting as well. 
 
 
 ![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mainFrame.jpg)
