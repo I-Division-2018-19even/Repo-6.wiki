@@ -6,6 +6,8 @@
 
 * everybody wants to draw beautiful rangoli infront of our house but most of the time ,due to scarcity of time they unable to do so.that's  why  we want to develop rangoli making machine in machine assignment.
 
+ manual diagram
+
 ## Existing Solutions 
 the existing solutions of the problems are:
 ### 1.Rangavalli
