@@ -16,6 +16,8 @@ the existing solutions of the problems are:
 
  * The rangavalli is the machine which design to work outdoor on field,so the machine should be as steady as possible.while making the rangavalli the accuracy of the mechanism of the machine can be in the range 5 to 7mm.previously they have decided to use XY mechanism which is very accurate and uses two stepper motors,which in terms eases the programming and trouble shooting as well. 
 
+![img.2](https://camo.githubusercontent.com/9da33bc1dd644fda89f0c07f9be183543e4b60bc/687474703a2f2f617263686976652e66616261636164656d792e6f72672f323031362f6661626c616276696779616e61736872616d2f7465616d576f726b2f696d672f6d61696e4672616d652e6a7067)
+
 
  * By looking at the diagram included above, the red cycle indicates the crossover of the timing belt which may cause the error .When edited the configuration file of the Marlin firmware and uploaded into their RAMBo board.
 
