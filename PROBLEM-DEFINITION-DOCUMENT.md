@@ -30,7 +30,7 @@
 ||Observation and from Lit.survey|Requirements
 |-|-|-
 1.|Based on the observation made it should be comfortable to use|user friendly|
-2.|It should not cause any harm to the user|should be safe|
+2.|||
 
 ## Pair-wise Comparison Chart
 
@@ -43,11 +43,11 @@ portable|0|0|1|***|1|
 
 ## Design objectives
 
-1. Machine should be safe. (Should not harm the user.)
+1. 
 
-2. Machine must have minimum weight.(Less weight)
+2.
 
-3. Machine must be user friendly.(Easy to use,low maintenance.)
+3.
 
 4. It should portable.(Easy to carry.)
 
