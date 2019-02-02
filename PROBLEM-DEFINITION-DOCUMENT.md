@@ -69,8 +69,10 @@ A boy in a upcoming rangoli competition wants to show his talent of creating ran
 
 ## Functions
 1. User should able to select rangoli pattern.
+
 2. Machine should be able to sketch the pattern.
-3.Machine should indicate the process termination.
+
+ 3.Machine should indicate the process termination.
 
 ### Problem definition version 1.3
 
