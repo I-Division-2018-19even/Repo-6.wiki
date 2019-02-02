@@ -140,12 +140,20 @@ img.12
  AIM:To make a machine which can draw  rangoli designs on the floor.
  diagram
 
+![](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig2/AS:391394230325250@1470327064111/Haptic-device-agent.png)
+
+img.13
+
 ### SYSTEM DESIGN
  FUNCTIONALITY:
 
  The system is designed to perform traditional painting using open source framework with contemporary tools to create human drawing environment like situation.The flowchart for accomplishing such task is explained below.
 
  flowchart diagram
+
+![](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig3/AS:391394230325251@1470327064153/Flowchart-of-the-system.png)
+
+img.14
 
 
 
