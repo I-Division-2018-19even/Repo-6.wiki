@@ -129,7 +129,7 @@ img.12
  First they listed out the shapes given by their mentor and wrote the  Arduino codes for the given shapes accordingly to their robot so that their robot is able to draw a rangoli of that shape taking care of where to and where not to drop the rangoli powder.
  
 
-### INITIAL APPROACH:
+### APPROACH:
 1. First of all, they started by making a well functional robot which is able to move according to the given shapes.
 2. Their next step was to attach a powder dropping  device which is controlled by a servo motor. This device would control the powder dropping process.
 3. Their last aim was to ensure that the robot does not smudge the already drawn figure when it is drawing overlapping figures.
