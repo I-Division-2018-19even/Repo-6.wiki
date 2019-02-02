@@ -126,12 +126,13 @@ img.12
 2. IED Lab.
 
  ### WORKING:
- First they list out the shapes given by their mentor and writes the  Arduino codes for the given shapes accordingly to their robot so that their robot is able to draw a rangoli of that shape taking care of where to and where not to drop the rangoli powder.
+ First they listed out the shapes given by their mentor and wrote the  Arduino codes for the given shapes accordingly to their robot so that their robot is able to draw a rangoli of that shape taking care of where to and where not to drop the rangoli powder.
  
+
 ### INITIAL APPROACH:
-1. First of all,they all start by making a well functional robot which is able to move according to the given shapes.
-2. Their next step would be attach a powder dropping  device which is controlled by a servo motor.This device would control the powder dropping process.
-3. their last aim would be able to ensure that the robot does not smudge the already drawn figure when it is drawing overlapping figures.
+1. First of all, they started by making a well functional robot which is able to move according to the given shapes.
+2. Their next step was to attach a powder dropping  device which is controlled by a servo motor. This device would control the powder dropping process.
+3. Their last aim was to ensure that the robot does not smudge the already drawn figure when it is drawing overlapping figures.
 
 ### TOOLS AND SOFTWARES USED:
   1. Arduino IDE.
@@ -148,7 +149,8 @@ img.14
 
 ## 3.SMART STRUCTURE FOR AUTOMATED RANGOLI
  AIM:To make a machine which can draw  rangoli designs on the floor.
- diagram
+
+### Set up
 
 ![](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig2/AS:391394230325250@1470327064111/Haptic-device-agent.png)
 
