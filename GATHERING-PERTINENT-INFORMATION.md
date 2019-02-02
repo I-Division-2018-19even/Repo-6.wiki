@@ -21,7 +21,6 @@ the existing solutions of the problems are:
 img.1
 
 ![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg)
-
 img.2
 
 
@@ -30,11 +29,15 @@ img.2
 
 RAMBo pcb diagram.
 
-![](![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/Rambo-conn-all.jpg) img.4
+![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/Rambo-conn-all.jpg)
+
+img.3
 
  below is the 3D cad Model of the cycloid mechanism.
 
-![](![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg)  img.5
+![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg)  
+
+img.4
  
 ## MATERIALS USED:
 
@@ -66,7 +69,56 @@ SI.NO.|COMPONENTS OR PARTS USED|SPECIFICATION|COST|LINKS|
 AIM:To make a robot which can draw simple shapes on the floor.
 
 ### LIST OF COMPONENTS:
-1.
+1.Arduino AR
+
+![](https://lh5.googleusercontent.com/_MVmJGxq2VcGjPmG2inL36D6_DFls6Vho6tdJtDfcPoy63-ZNdGsDstc58HLDQvhka3VB-iR-g_-342oaz1zQwPfY8Nwvx0rRAIvWF004W6QeVTLTU-EET90H8ZLMU8lPLXcbbM)
+
+img.5
+
+2.H-Bridge L298
+
+![](https://lh5.googleusercontent.com/u8F9e8Vf98NsGn9QHZ7pD4gzkuotfzUsw3noN3J7ymjAEaCQ6CklQzSaQADZGlh_5Ev9iTCVtreIjJWqfUi3YJ8nIROlaNYZXEsKSA9kn32QVIbxu5ydIUaC6oq27f6SqRXKamQ)
+
+img.6
+
+
+3.2200 mAh Battery
+
+![](https://lh4.googleusercontent.com/2Kc8HtaBjQxr_2FHfArEmR8jor0k1hRtwgRK0f0XNpBFxpmpTEkDL0Rd-4oh1Ore5Rons7ddEjs6Pz0JIpsL_NG8plvLYSkn-CHrR3rM105vA6ktcdMi0yCIGw1LhIlJH-aFsuY)
+
+img.7
+
+4.Caster Wheel
+
+![](https://lh6.googleusercontent.com/vS6SVLq8Fv8C_HFTONT29HQGzUmZ0zexwbC8XeK7wHjGSHDlmzcnWxxgPCqDDKYMZ6KxEIaNdQXKGmNAa5hAhtmFfZncdJ0STo-yfILwia-O1mO51MAyNjuouXqcJerktcFbSDs)
+
+img.8
+
+5.Robot Mount
+
+![](https://lh5.googleusercontent.com/tjbUyerklKJA1GsJwg6_8g7c0WukZfLknFHyBroKezGkl38NTlh8Iz4F2YaHqKU2_uLiynOd85A47M4hNOkpgxOfqOw0Tr_ZierFfXIw1uXqbJMHAdY_3mPxcDwMkmLYYiyRNlg)
+
+img.9
+
+6. 2 DC Motors
+
+![](https://lh4.googleusercontent.com/xrF3MaYEa370v2rcFL5gBWx5AwDt9TKNoK2M-oSLeupp8nOKqQWREym2dtKxJPgwAIoUi5Aji5fPM0FAK2l0t5Cysipp4HhT4RkPr9J6ZDEFUgcJ5Lcv__JE6nxcIlX99MqAzHk)
+
+img.10
+
+7.1 Servo Motor
+
+![](http://3.bp.blogspot.com/-be-D2xbU-Ig/VRgQZST5zdI/AAAAAAAAAD8/pZLP58HFtLk/s1600/download.jpg)
+
+img.11
+
+8.Wheels
+
+![](https://lh5.googleusercontent.com/I65_4arV6pF-oEkWnAa_vxKCX7mEFz7BxJnJBD1kSrfz2k1I4lW9rCEdrZL3q_UgWJdENhG9Eg37riEmKV6WjTb4vEwPq3rQxvrEm9xmWfhp4ikYcstVKqDTxwbX8nRHJzpNSEU)
+
+img.12
+
+
 ### SOURCES OF COMPONENTS:
 
 1. Lajpat Rai Market,Chandani chowka.
@@ -94,6 +146,8 @@ AIM:To make a robot which can draw simple shapes on the floor.
  The system is designed to perform traditional painting using open source framework with contemporary tools to create human drawing environment like situation.The flowchart for accomplishing such task is explained below.
 
  flowchart diagram
+
+
 
  RESULT AND EXPERIMENTS:
 
