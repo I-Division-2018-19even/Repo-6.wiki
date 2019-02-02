@@ -237,6 +237,22 @@ In this experiment we used haptic device with a sprinkler surmounted on it to dr
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Potentiometer_cutaway_drawing.png/290px-Potentiometer_cutaway_drawing.png)
  
+![](https://4.imimg.com/data4/LW/QD/MY-125053/dc-motor-500x500.jpg)
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Electronics-White-Breadboard.jpg/220px-Electronics-White-Breadboard.jpg)
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Stepper_Motor_11.jpg/220px-Stepper_Motor_11.jpg)
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Wall-Wart-AC-Adapter.jpg/220px-Wall-Wart-AC-Adapter.jpg)
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Electronic-Axial-Lead-Resistors-Array.jpg/200px-Electronic-Axial-Lead-Resistors-Array.jpg)
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Voltage_Regulator.png/170px-Voltage_Regulator.png)
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/LED%2C_5mm%2C_green_%28en%29.svg/220px-LED%2C_5mm%2C_green_%28en%29.svg.png)
+
+![](http://www.geeetech.com/wiki/images/1/1a/Relay_2.jpg)
+
 ### references 1:
 •	RAMBo Wiki
 
