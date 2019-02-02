@@ -45,6 +45,7 @@ SI.NO.|COMPONENTS OR PARTS USED|SPECIFICATION|COST|LINKS|
 3.|Linear Bearing|688 Radial Bearing|329.00|http://wwww.ebey.in/itm/121910522468?aff_source=Sok-Google.com
 4.|timing belt 6mm|6mm width, 2mm pitch|730.00|http://www.amazon.in/E-accexpert-2GT-6mm-Rubber-Opening-Printer/dpB0141NCUFY?e=UTF8&keywords=timing%20belt%206mm&qid=1460566928&ref_=sr_1_4&sr=8-4
 
+
 ### 2.Rangoli Making Robot
 
 AIM:To make a robot which can draw simple shapes on the floor.
