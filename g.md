@@ -29,7 +29,7 @@ RAMBo pcb diagram.
 
 AIM:To make a robot which can draw simple shapes on the floor.
 
-###LIST OF COMPONENTS:
+### LIST OF COMPONENTS:
 
 ### SOURCES OF COMPONENTS:
 
@@ -50,3 +50,52 @@ AIM:To make a robot which can draw simple shapes on the floor.
 
 ## 3.SMART STRUCTURE FOR AUTOMATED RANGOLI
  AIM:To make a machine which can draw  rangoli designs on the floor.
+ diagram
+
+### SYSTEM DESIGN
+ FUNCTIONALITY:
+ The system is designed to perform traditional painting using open source framework with contemporary tools to create human drawing environment like situation.The flowchart for accomplishing such task is explained below.
+ flowchart diagram
+
+ RESULT AND EXPERIMENTS:
+  In this experiment they used haptic device with a sprinkler surmounted on it to draw the rangoli .An image of rangoli was given as input to the system.During the experiments the colour used in this painting is such that it sticks to the canvas,avoiding spreading of the colour due to the movements of the wheels of the agent.
+ 
+### REFERENCES 1:
+* RAMBo Wiki.
+
+* Marlin firmware.
+ 
+* Download Marlin from github.
+ 
+* Importance of rangoli.
+
+* Secret behind rangoli.
+  
+* Why do indians draw rangoli-Scientific reason.
+
+* Configuration.h-Marlin as per rangavalli.
+ 
+* BearingHousing.cdr
+ 
+* MotorClamp.cdr
+ 
+* newMotorClamp.cdr 
+
+### REFERENCES 2:
+1. 
+2. 
+3. 
+4. 
+
+### REFERENCES 3:
+1. 
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8. 
+
+ 
+
