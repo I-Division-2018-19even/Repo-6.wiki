@@ -25,7 +25,8 @@ the existing solutions of the problems are:
 RAMBo pcb diagram.
 
  below is the 3D cad Model of the cycloid mechanism.
- diagram
+ 
+![IMG.5](https://camo.githubusercontent.com/7ff5c1effbe25758cd2a5451ea4359c03a127fd8/687474703a2f2f617263686976652e66616261636164656d792e6f72672f323031362f6661626c616276696779616e61736872616d2f7465616d576f726b2f696d672f33644d6f64656c2e6a7067)
 
 ## MATERIALS USED:
 
