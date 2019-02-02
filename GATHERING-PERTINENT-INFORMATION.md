@@ -1,8 +1,8 @@
 # RANGOLI MAKING MACHINE
 ## Introduction
-* We have decided to make rangoli making machine.Rangoli is an art in which granular flour of marble is used to draw a pictureand different designs,In india it is tradition to draw rangoli on special occasions.
+* We have decided to make rangoli making machine. Rangoli is an art in which granular flour of marble is used to draw a pictureand different designs,In india it is tradition to draw rangoli on special occasions.
 
-* india early  in the morning people showers water on floor in front of house and draws Rangoli .specially ladies does this task.But now a days there are professional artist who makes beautiful rangolies too. making a rangoli consumes significant amount of time if there is no practice also it is a part of skill.
+* India early  in the morning people showers water on floor in front of house and draws Rangoli .specially ladies does this task.But now a days there are professional artist who makes beautiful rangolies too. making a rangoli consumes significant amount of time if there is no practice also it is a part of skill.
 
 * everybody wants to draw beautiful rangoli infront of our house but most of the time ,due to scarcity of time they unable to do so.that's  why  we want to develop rangoli making machine in machine assignment.
 
@@ -66,7 +66,7 @@ SI.NO.|COMPONENTS OR PARTS USED|SPECIFICATION|COST|LINKS|
 AIM:To make a robot which can draw simple shapes on the floor.
 
 ### LIST OF COMPONENTS:
-
+1.
 ### SOURCES OF COMPONENTS:
 
 1. Lajpat Rai Market,Chandani chowka.
