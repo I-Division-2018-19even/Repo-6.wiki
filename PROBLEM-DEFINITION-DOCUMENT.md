@@ -15,11 +15,10 @@
 7.|Should the process termination be indicated?|yes|objective|
 8.|Should it take less time than manual drawing?|yes|objective|
 9.|What should be the budget?|Rs. 4000|constraint| 
-10.|What should be the size of the machine?|2 feet|constraint|
-11.|How many designs should it be able to draw?|2|constraint|
-12.|Should it be automatic or semiautomatic?|automatic|constraint|
-13.|What is the time limit for the completion of rangoli?|5 minutes|constraint|
-14.|What kind of Rangoli designs are needed?|Circle and square|constraint|
+10.|How many designs should it be able to draw?|2|constraint|
+11.|Should it be automatic or semiautomatic?|automatic|constraint|
+12.|What is the time limit for the completion of rangoli?|5 minutes|constraint|
+13.|What kind of Rangoli designs are needed?||constraint|
 
 
  
