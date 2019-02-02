@@ -9,6 +9,9 @@
 ## Existing Solutions 
 the existing solutions of the problems are:
 ### 1.Rangavalli
+
+ WORKING:
+
  * The rangavalli is the machine which design to work outdoor on field,so the machine should be as steady as possible.while making the rangavalli the accuracy of the mechanism of the machine can be in the range 5 to 7mm.previously they have decided to use XY mechanism which is very accurate and uses two stepper motors,which in terms eases the programming and trouble shooting as well. 
 
  diagram
@@ -18,3 +21,32 @@ the existing solutions of the problems are:
 RAMBo pcb diagram.
 
  below is the 3D cad Model of the cycloid mechanism.
+ diagram
+
+## MATERIALS USED:
+
+### 2.Rangoli Making Robot
+
+AIM:To make a robot which can draw simple shapes on the floor.
+
+###LIST OF COMPONENTS:
+
+### SOURCES OF COMPONENTS:
+
+1. Lajpat Rai Market,Chandani chowka.
+2. IED Lab.
+
+ WORKING:
+ First they list out the shapes given by their mentor and writes the  Arduino codes for the given shapes accordingly to their robot so that their robot is able to draw a rangoli of that shape taking care of where to and where not to drop the rangoli powder.
+ 
+### INITIAL APPROACH:
+1. First of all,they all start by making a well functional robot which is able to move according to the given shapes.
+2. Their next step would be attach a powder dropping  device which is controlled by a servo motor.This device would control the powder dropping process.
+3. their last aim would be able to ensure that the robot does not smudge the already drawn figure when it is drawing overlapping figures.
+
+### TOOLS AND SOFTWARES USED:
+  1. Arduino IDE.
+  2. Soldering kit.
+
+## 3.SMART STRUCTURE FOR AUTOMATED RANGOLI
+ AIM:To make a machine which can draw  rangoli designs on the floor.
