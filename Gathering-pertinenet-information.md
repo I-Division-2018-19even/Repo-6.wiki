@@ -253,6 +253,8 @@ In this experiment we used haptic device with a sprinkler surmounted on it to dr
 
 ![](http://www.geeetech.com/wiki/images/1/1a/Relay_2.jpg)
 
+
+
 ### references 1:
 •	RAMBo Wiki
 
