@@ -171,7 +171,7 @@ img.16
 
  RESULT AND EXPERIMENTS:
 
-  In this experiment they used haptic device with a sprinkler surmounted on it to draw the rangoli .An image of rangoli was given as input to the system.During the experiments the colour used in this painting is such that it sticks to the canvas,avoiding spreading of the colour due to the movements of the wheels of the agent.
+  In this experiment they used haptic device with a sprinkler surmounted on it to draw the rangoli .An image of rangoli was given as input to the system. During the experiments the colour used in this painting is such that it sticks to the canvas,avoiding spreading of the colour due to the movements of the wheels of the agent.
  
 ### REFERENCES 1:
 * RAMBo Wiki.
