@@ -136,13 +136,22 @@ img.12
   1. Arduino IDE.
   2. Soldering kit.
 
+![](http://1.bp.blogspot.com/-wSH5-uQlTjw/VUNBHvhJ2II/AAAAAAAAAE0/QIFdUu6nK5g/s1600/20150501_141455.jpg)
+
+img.13
+
+![](http://1.bp.blogspot.com/-4q0VZByLoMo/VUND-t-SyrI/AAAAAAAAAFI/JhsRH-3gfSU/s1600/upload.png)
+
+img.14
+
+
 ## 3.SMART STRUCTURE FOR AUTOMATED RANGOLI
  AIM:To make a machine which can draw  rangoli designs on the floor.
  diagram
 
 ![](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig2/AS:391394230325250@1470327064111/Haptic-device-agent.png)
 
-img.13
+img.15
 
 ### SYSTEM DESIGN
  FUNCTIONALITY:
@@ -153,7 +162,7 @@ img.13
 
 ![](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig3/AS:391394230325251@1470327064153/Flowchart-of-the-system.png)
 
-img.14
+img.16
 
 
 
