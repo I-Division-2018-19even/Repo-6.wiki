@@ -8,13 +8,13 @@
 |-|-|-|-
 1.|What should be the weight of the machine?|as low as possible|objective|
 2.|How many colours are to be taken?| minimum 3 colours|objective|
-3.|What should be the budget?|Rs. 4000|constraint|
-4.|Should it store the rangoli powder?|yes|objective|
-5.|What should be the size of the rangoli?|Less than 2 feet|objective|
-6.|Do you want the machine to be portable?|yes|objective|
-7.|What should be the thickness of the rangoli drawn?|normal|objective|
-8.|Should the process termination be indicated?|yes|objective|
-9.|Should it take less time than manual drawing?|yes|objective| 
+3.|Should it store the rangoli powder?|yes|objective|
+4.|What should be the size of the rangoli?|Less than 2 feet|objective|
+5.|Do you want the machine to be portable?|yes|objective|
+6.|What should be the thickness of the rangoli drawn?|normal|objective|
+7.|Should the process termination be indicated?|yes|objective|
+8.|Should it take less time than manual drawing?|yes|objective|
+9.|What should be the budget?|Rs. 4000|constraint| 
 10.|What should be the size of the machine?|2 feet|constraint|
 11.|How many designs should it be able to draw?|2|constraint|
 12.|Should it be automatic or semiautomatic?|automatic|constraint|
