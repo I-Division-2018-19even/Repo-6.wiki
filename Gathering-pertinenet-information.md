@@ -229,7 +229,13 @@ Flowchart of the system
  
 ### RESULT & EXPERIMENTS 
  
-In this experiment we used haptic device with a sprinkler surmounted on it to draw the Rangoli. An image of Rangoli was given as input to the system. During the experiments the color used in this painting is such that it sticks to the canvas, avoiding spreading of the color due the movements of wheels of the agent.  
+In this experiment we used haptic device with a sprinkler surmounted on it to draw the Rangoli. An image of Rangoli was given as input to the system. During the experiments the color used in this painting is such that it sticks to the canvas, avoiding spreading of the color due the movements of wheels of the agent.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg)  
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Potentiometer.jpg/220px-Potentiometer.jpg)
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Potentiometer_cutaway_drawing.png/290px-Potentiometer_cutaway_drawing.png)
  
 ### references 1:
 •	RAMBo Wiki
