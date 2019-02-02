@@ -18,6 +18,8 @@ the existing solutions of the problems are:
 
  ![IMG. 2](https://camo.githubusercontent.com/9da33bc1dd644fda89f0c07f9be183543e4b60bc/687474703a2f2f617263686976652e66616261636164656d792e6f72672f323031362f6661626c616276696779616e61736872616d2f7465616d576f726b2f696d672f6d61696e4672616d652e6a7067)
 
+![IMG.3](https://camo.githubusercontent.com/d23ecec396eca49551425345e00c18b26ec76661/687474703a2f2f617263686976652e66616261636164656d792e6f72672f323031362f6661626c616276696779616e61736872616d2f7465616d576f726b2f696d672f726f6c6c65722e6a7067)
+
  * By looking at the diagram included above, the red cycle indicates the crossover of the timing belt which may cause the error .When edited the configuration file of the Marlin firmware and uploaded into their RAMBo board.
 
 RAMBo pcb diagram.
