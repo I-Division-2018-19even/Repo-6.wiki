@@ -33,13 +33,12 @@
 
 ## Pair-wise Comparison Chart
 
-Goals|Storage of powder|Portable|Normal thickness of rangoli|Time taken is less than manual drawing |Multicolour|score|
--|-|-|-|-|-|-|
-Storage|***|0|1|0|1|2|
-Portable|1|***|1|0|1|3|
-Thickness|0|0|***|0|1|1|
-Time efficient|1|1|1|***|1|4|
-Multicolour|0|0|0|0|***|0|
+Goals|Storage|Portable|Time efficient|Multicolour|score|
+-|-|-|-|-|-|
+Storage|***|0|0|0|0|
+Portable|1|***|0|0|1|
+Time efficient|1|1|***|0|2|
+Multicolour|1|1|1|***|3|
 
 ## Design objectives
 
@@ -47,11 +46,9 @@ Multicolour|0|0|0|0|***|0|
 
 2. Portable
 
-3. Normal thickness of the rangoli
+3. Time taken is less than manual drawing
 
-4. Time taken is less than manual drawing
-
-5. Multicolour
+4. Multicolour
 
 ### Problem definition version 1.1
  
