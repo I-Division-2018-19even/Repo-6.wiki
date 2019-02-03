@@ -25,10 +25,10 @@ WORKING:
 
 
 ![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/mainFrame.jpg)
-img.1
+
 
 ![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/roller.jpg)
-img.2
+
 
 ## Building the Machine
 
@@ -36,14 +36,14 @@ Below is the 3D cad Model of the cycloid mechanism.
 
 ![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/3dModel.jpg)  
 
-img.3
+
 
 
 ### RAMBo pcb diagram.
 
 ![](http://archive.fabacademy.org/2016/fablabvigyanashram/teamWork/img/Rambo-conn-all.jpg)
 
-img.4
+
 
  
  
@@ -79,52 +79,45 @@ AIM:To make a robot which can draw simple shapes on the floor.
 ### LIST OF COMPONENTS:
 1.Arduino AR
 
-![](https://lh5.googleusercontent.com/_MVmJGxq2VcGjPmG2inL36D6_DFls6Vho6tdJtDfcPoy63-ZNdGsDstc58HLDQvhka3VB-iR-g_-342oaz1zQwPfY8Nwvx0rRAIvWF004W6QeVTLTU-EET90H8ZLMU8lPLXcbbM)
-
-img.5
-
-2.H-Bridge L298
-
-![](https://lh5.googleusercontent.com/u8F9e8Vf98NsGn9QHZ7pD4gzkuotfzUsw3noN3J7ymjAEaCQ6CklQzSaQADZGlh_5Ev9iTCVtreIjJWqfUi3YJ8nIROlaNYZXEsKSA9kn32QVIbxu5ydIUaC6oq27f6SqRXKamQ)
-
-img.6
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg)  
 
 
-3.2200 mAh Battery
+
+2.2200 mAh Battery
 
 ![](https://lh4.googleusercontent.com/2Kc8HtaBjQxr_2FHfArEmR8jor0k1hRtwgRK0f0XNpBFxpmpTEkDL0Rd-4oh1Ore5Rons7ddEjs6Pz0JIpsL_NG8plvLYSkn-CHrR3rM105vA6ktcdMi0yCIGw1LhIlJH-aFsuY)
 
-img.7
 
-4.Caster Wheel
+
+3.Caster Wheel
 
 ![](https://lh6.googleusercontent.com/vS6SVLq8Fv8C_HFTONT29HQGzUmZ0zexwbC8XeK7wHjGSHDlmzcnWxxgPCqDDKYMZ6KxEIaNdQXKGmNAa5hAhtmFfZncdJ0STo-yfILwia-O1mO51MAyNjuouXqcJerktcFbSDs)
 
-img.8
+
+
+4. DC motors
+
+![](https://4.imimg.com/data4/LW/QD/MY-125053/dc-motor-500x500.jpg)
+
 
 5.Robot Mount
 
 ![](https://lh5.googleusercontent.com/tjbUyerklKJA1GsJwg6_8g7c0WukZfLknFHyBroKezGkl38NTlh8Iz4F2YaHqKU2_uLiynOd85A47M4hNOkpgxOfqOw0Tr_ZierFfXIw1uXqbJMHAdY_3mPxcDwMkmLYYiyRNlg)
 
-img.9
 
-6. 2 DC Motors
 
-![](https://lh4.googleusercontent.com/xrF3MaYEa370v2rcFL5gBWx5AwDt9TKNoK2M-oSLeupp8nOKqQWREym2dtKxJPgwAIoUi5Aji5fPM0FAK2l0t5Cysipp4HhT4RkPr9J6ZDEFUgcJ5Lcv__JE6nxcIlX99MqAzHk)
 
-img.10
-
-7.1 Servo Motor
+6.1 Servo Motor
 
 ![](http://3.bp.blogspot.com/-be-D2xbU-Ig/VRgQZST5zdI/AAAAAAAAAD8/pZLP58HFtLk/s1600/download.jpg)
 
-img.11
 
-8.Wheels
+
+7.Wheels
 
 ![](https://lh5.googleusercontent.com/I65_4arV6pF-oEkWnAa_vxKCX7mEFz7BxJnJBD1kSrfz2k1I4lW9rCEdrZL3q_UgWJdENhG9Eg37riEmKV6WjTb4vEwPq3rQxvrEm9xmWfhp4ikYcstVKqDTxwbX8nRHJzpNSEU)
 
-img.12
+
 
 
 ### SOURCES OF COMPONENTS:
@@ -147,11 +140,11 @@ img.12
 
 ![](http://1.bp.blogspot.com/-wSH5-uQlTjw/VUNBHvhJ2II/AAAAAAAAAE0/QIFdUu6nK5g/s1600/20150501_141455.jpg)
 
-img.13
+
 
 ![](http://1.bp.blogspot.com/-4q0VZByLoMo/VUND-t-SyrI/AAAAAAAAAFI/JhsRH-3gfSU/s1600/upload.png)
 
-img.14
+
 
 
 ## 3.SMART STRUCTURE FOR AUTOMATED RANGOLI
@@ -161,7 +154,7 @@ img.14
 
 ![](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig2/AS:391394230325250@1470327064111/Haptic-device-agent.png)
 
-img.15
+
 
 ### SYSTEM DESIGN
  FUNCTIONALITY:
@@ -172,7 +165,7 @@ img.15
 
 ![](https://www.researchgate.net/profile/Suman_Deb3/publication/286451406/figure/fig3/AS:391394230325251@1470327064153/Flowchart-of-the-system.png)
 
-img.16
+
 
 
 
@@ -255,6 +248,20 @@ A light emitting diode is a semiconductor light when current flows through it. e
 ![](http://www.geeetech.com/wiki/images/1/1a/Relay_2.jpg)
 
 The Arduino Relay module allows a wide range of microcontroller such as Arduino,AVR,,PIC,ARM with digital outputs to control larger loads and devices like ACor DC motors,electromagnets,solenoids and incandescent light bulbs.This module is designed to be integrated with 2 relays that it is capable of control 2 relays.the relay shield use one QIANJI JQC-3F high quality relay with rated load7A/240V AC,10A/125V AC. The relay output stste is individually  indicated by a light emitting diode.
+
+### COST ESTIMATION 
+
+SI.NO.|COMPONENTS|COST in Rs.|
+-|-|-|
+1.|Arduino|930.00|
+2.|stepper motor|250.00|
+3.|relay|140.00|
+4.|servo motor|170.00|
+5.|LED bulbs|20.00|
+6.|IR sensors|60.00|
+7.|wires|90.00|
+8.|micro controller|67.00|
+9.|potentiometers|60.00|
 
  
 ### REFERENCES 1:
