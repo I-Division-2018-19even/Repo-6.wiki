@@ -33,16 +33,16 @@
 
 ## Pair-wise Comparison Chart
 
-Goals|Safety|user friendly||portable|score
+Goals|Safety|user friendly|multicolour|portable|score
 -|-|-|-|-|-|
 Safety|***|1|1|1|3|
-user friendly|0|***|1|1|2|
-||0|0|***|0|0|
-portable|0|0|1|***|1|
+user friendly|0|***|0|1|1|
+|multicolour|0|1|***|1|2|
+portable|0|0|0|***|0|
 
 ## Design objectives
 
-1. 
+1. Machine should able to draw multi coloured rangoli. 
 
 2.
 
