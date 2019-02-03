@@ -6,13 +6,13 @@
 
 ||Questions|Answers|category
 |-|-|-|-
-1.|What should be the weight of the machine?|less than 4 kg|constraint|
-2.|How many colours are to be taken?| minimum 3 colours|constraint|
-3.|Should it store the rangoli powder?|yes|objective|
-4.|What should be the size of the rangoli?|Less than 2*2 feet|constraint|
-5.|Do you want the machine to be portable?|yes|objective|
-6.|What should be the thickness of the rangoli drawn?|normal|objective|
-7.|Should it take less time than manual drawing?|yes|objective|
+1.|Should it store the rangoli powder?|yes|objective|
+2.|Do you want the machine to be portable?|yes|objective|
+3.|What should be the thickness of the rangoli drawn?|normal|objective|
+4.|Should it take less time than manual drawing?|yes|objective|
+5.|What should be the weight of the machine?|less than 4 kg|constraint|
+6.|How many colours are to be taken?| minimum 3 colours|constraint|
+7.|What should be the size of the rangoli?|Less than 2*2 feet|constraint|
 8.|What should be the budget?|Rs. 4000|constraint| 
 9.|Should it be automatic or semiautomatic?|automatic|constraint|
 10.|What is the time limit for the completion of rangoli?|5 minutes|constraint|
@@ -33,11 +33,11 @@
 
 ## Pair-wise Comparison Chart
 
-Goals|Safety|user friendly|Low weight|portable|score
+Goals|Safety|user friendly||portable|score
 -|-|-|-|-|-|
 Safety|***|1|1|1|3|
 user friendly|0|***|1|1|2|
-Low weight|0|0|***|0|0|
+||0|0|***|0|0|
 portable|0|0|1|***|1|
 
 ## Design objectives
