@@ -203,8 +203,11 @@ A potntiometer  is a three terminal resistor with sliding or rotating contact th
 
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields.Nearly all types of DC motors have some internal mechanism either electromechanical or electronic to periodically change the direction of current flow in part of the motor. A DC motor's speed can b e controlled over a wide range,using either a variable suppy voltage or by changing the strength of current in its field windings. Small DC motors are usrd in tools,toys and appliances. The universal motor can operate on the direct current but is a light weight brushed motor used for portable power tools and appliances.
 
+### Breadboard:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Electronics-White-Breadboard.jpg/220px-Electronics-White-Breadboard.jpg)
+
+A Breadboard is a construction base for prototyping of electronics.It is also called as solderless breadboard because of the solderless breadboard does not require soldering,it is re useable.this makes it easy to use for creating temporary prototype and experimenting with circuit design.for this reason,solderrless breadboards are also popular with students and in technological education.
 
 
 ### Stepper motor
@@ -214,9 +217,17 @@ A DC motor is any of a class of rotary electrical machines that converts direct 
 A stepper motor is a brush less DC electric motor that divides a full rotation into a number of equal steps. The motor's
 position can then be commanded to move and hold at on of these steps without any posision sensor for feedback (an open-loop controller) as long as tje motor is carefully sized to the application in respect to torque and speed. Switched reluctance motors are very large stepping motors with a redused pole count and generally are closed loop commutated.     
 
+### Adapter:
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Wall-Wart-AC-Adapter.jpg/220px-Wall-Wart-AC-Adapter.jpg)
 
+An adapter/adaptor is a device that converts attributes of one electrical device or system to those of an otherwise incompatible device or system.some modify poweror signal attributes,while others merely adapt the physical form of one electrical connector to another.
+
+### Resistor:
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Electronic-Axial-Lead-Resistors-Array.jpg/200px-Electronic-Axial-Lead-Resistors-Array.jpg)
+
+A resistor is a passsive two terminal electrical component that implements electrical resistance as a circuit element.in electronic circuits,resistor are used to reduce current flow,adjust signal levels,to divide voltage,bias active elements and terminate transmission lines,among other uses.fixed resistors have resistances that only change slightly with temperature ,time or operating voltage.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Voltage_Regulator.png/170px-Voltage_Regulator.png)
 
