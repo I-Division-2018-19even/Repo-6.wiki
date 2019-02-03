@@ -61,7 +61,13 @@ A boy in a upcoming rangoli competition wants to show his talent of creating ran
 
 2. The size of the rangoli should be 2*2 feet
 
-3. Cost of the 
+3. Cost of the Machine should be Rs.4000
+
+4. Machine should be automatic
+
+5. The time limit of completion of rangoli is 5 minutes
+
+6. Minimum 3 designs of rangoli are necessary
 
 ### Problem definition version 1.2
 
