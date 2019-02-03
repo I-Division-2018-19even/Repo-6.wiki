@@ -229,10 +229,13 @@ An adapter/adaptor is a device that converts attributes of one electrical device
 
 A resistor is a passsive two terminal electrical component that implements electrical resistance as a circuit element.in electronic circuits,resistor are used to reduce current flow,adjust signal levels,to divide voltage,bias active elements and terminate transmission lines,among other uses.fixed resistors have resistances that only change slightly with temperature ,time or operating voltage.
 
+### IC's:
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Voltage_Regulator.png/170px-Voltage_Regulator.png)
 
+### LED :
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/LED%2C_5mm%2C_green_%28en%29.svg/220px-LED%2C_5mm%2C_green_%28en%29.svg.png)
 
+### RELAY :
 ![](http://www.geeetech.com/wiki/images/1/1a/Relay_2.jpg)
 
  
