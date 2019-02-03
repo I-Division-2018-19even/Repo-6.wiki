@@ -192,8 +192,12 @@ Arduino is an open source electronics platform based on easy to use hardware and
 A potntiometer  is a three terminal resistor with sliding or rotating contact that forms an adjustable voltage driver.If only two terminals are used,one end and the wiper,it acts as a variable resistor or rheostat.Potentiometers are commonly used to control electrical devices such as volume controls on audio equipment.Potentiometer operated by a mechanism can be used as position transducer. 
 
 
+### DC motor
  
 ![](https://4.imimg.com/data4/LW/QD/MY-125053/dc-motor-500x500.jpg)
+
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields.Nearly all types of DC motors have some internal mechanism either electromechanical or electronic to periodically change the direction of current flow in part of the motor. A DC motor's speed can b e controlled over a wide range,using either a variable suppy voltage or by changing the strength of current in its field windings. Small DC motors are usrd in tools,toys and appliances. The universal motor can operate on the direct current but is a light weight brushed motor used for portable power tools and appliances.
+
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Electronics-White-Breadboard.jpg/220px-Electronics-White-Breadboard.jpg)
 
