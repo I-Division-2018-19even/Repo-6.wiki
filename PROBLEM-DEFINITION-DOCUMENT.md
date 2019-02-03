@@ -33,12 +33,13 @@
 
 ## Pair-wise Comparison Chart
 
-Goals|Safety|user friendly|multicolour|portable|score
--|-|-|-|-|-|
-Safety|***|1|1|1|3|
-user friendly|0|***|0|1|1|
-|multicolour|0|1|***|1|2|
-portable|0|0|0|***|0|
+Goals|Storage of powder|Portable|Normal thickness of rangoli|Time taken is less than manual drawing |Multicolour|score|
+-|-|-|-|-|-|-|
+Storage of powder|***|0|1|0|1|2|
+Portable|1|***|1|0|1|3|
+Normal thickness of the rangoli|0|0|***|0|1|1|
+Time taken is less than manual drawing|1|1|1|***|1|4|
+Multicolour|0|0|0|0|***|0|
 
 ## Design objectives
 
