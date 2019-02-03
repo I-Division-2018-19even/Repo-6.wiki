@@ -201,7 +201,13 @@ A DC motor is any of a class of rotary electrical machines that converts direct 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Electronics-White-Breadboard.jpg/220px-Electronics-White-Breadboard.jpg)
 
+
+### Stepper motor
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Stepper_Motor_11.jpg/220px-Stepper_Motor_11.jpg)
+
+A stepper motor is a brush less DC electric motor that divides a full rotation into a number of equal steps. The motor's
+position can then be commanded to move and hold at on of these steps without any posision sensor for feedback (an open-loop controller) as long as tje motor is carefully sized to the application in respect to torque and speed. Switched reluctance motors are very large stepping motors with a redused pole count and generally are closed loop commutated.     
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Wall-Wart-AC-Adapter.jpg/220px-Wall-Wart-AC-Adapter.jpg)
 
