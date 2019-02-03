@@ -1,8 +1,9 @@
 
 ## RANGOLI DRAWING MACHINE
 
-### Need statement- A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot
 ## Case study
+### NEED STATEMENT - A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot
+
 
 ||Questions|Answers|category
 |-|-|-|-
