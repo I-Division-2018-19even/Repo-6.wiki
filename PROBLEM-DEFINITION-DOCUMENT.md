@@ -35,21 +35,23 @@
 
 Goals|Storage of powder|Portable|Normal thickness of rangoli|Time taken is less than manual drawing |Multicolour|score|
 -|-|-|-|-|-|-|
-Storage of powder|***|0|1|0|1|2|
+Storage|***|0|1|0|1|2|
 Portable|1|***|1|0|1|3|
-Normal thickness of the rangoli|0|0|***|0|1|1|
-Time taken is less than manual drawing|1|1|1|***|1|4|
+Thickness|0|0|***|0|1|1|
+Time efficient|1|1|1|***|1|4|
 Multicolour|0|0|0|0|***|0|
 
 ## Design objectives
 
-1. Machine should able to draw multi coloured rangoli. 
+1. Storage of powder
 
-2.
+2. Portable
 
-3.
+3. Normal thickness of the rangoli
 
-4. It should portable.(Easy to carry.)
+4. Time taken is less than manual drawing
+
+5. Multicolour
 
 ### Problem definition version 1.1
  
@@ -57,11 +59,12 @@ A boy in a upcoming rangoli competition wants to show his talent of creating ran
 
 
 ## Constraints
-1.Cost of the machine should not exceed 4000/-
 
-2.It should be fully automatic
+1. The weight of the machine should be less than 4 kg
 
-3.The drawing of rangoli should complete within 5 minutes
+2. The size of the rangoli should be 2*2 feet
+
+3. Cost of the 
 
 ### Problem definition version 1.2
 
