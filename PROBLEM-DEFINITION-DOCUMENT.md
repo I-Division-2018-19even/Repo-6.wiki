@@ -2,7 +2,7 @@
 ## RANGOLI DRAWING MACHINE
 
 ## Case study
-### NEED STATEMENT - A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot
+### NEED STATEMENT - A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot.
 
 
 ||Questions|Answers|category
@@ -58,17 +58,17 @@ A boy in a upcoming rangoli competition wants to show his talent of creating ran
 
 ## Constraints
 
-1. The weight of the machine should be less than 4 kg
+1. The weight of the machine should be less than 4 kg.
 
-2. The size of the rangoli should be 2*2 feet
+2. The size of the rangoli should be 2*2 feet.
 
-3. Cost of the Machine should be Rs.4000
+3. Cost of the Machine should be Rs.4000.
 
-4. Machine should be automatic
+4. Machine should be automatic.
 
-5. The time limit of completion of rangoli is 5 minutes
+5. The time limit of completion of rangoli is 5 minutes.
 
-6. Minimum 3 designs of rangoli are necessary
+6. Minimum 3 designs of rangoli are necessary.
 
 ### Problem definition version 1.2
 
