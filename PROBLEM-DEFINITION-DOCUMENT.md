@@ -52,7 +52,7 @@ Multicolour|1|1|1|***|3|
 
 ### Problem definition version 1.1
  
-A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should to store the rangoli powder, should be portable, consume less time than manual drawing and should draw rangolis with different colours.  
+A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should store the rangoli powder and be portable. It must consume less time than manual drawing and also it should draw rangolis with different colours.  
 
 
 ## Constraints
@@ -71,10 +71,11 @@ A boy in a upcoming rangoli competition wants to show his talent of creating ran
 
 ### Problem definition version 1.2
 
-A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should be safe, should have minimum weight, must be user friendly and portable. The cost of machine do not exceed 4000/-, it should be fully automatic and the drawing of rangoli should complete within 5 minutes.
+A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should store the rangoli powder and be portable. It must consume less time than manual drawing and also it should draw rangolis with different colours. The weight of the machine is to be 4 kg and the size of the rangoli should be 2*2 feet. The Machine should be automatic and the time limit of completion of rangoli is 5 minutes. Minimum 3 designs of rangoli are aslo necessary.   
+
 
 ## Functions
-1. User should able to select rangoli pattern.
+1. User should be able to select rangoli pattern.
 
 2. Machine should be able to sketch the pattern.
 
@@ -82,7 +83,8 @@ A boy in a upcoming rangoli competition wants to show his talent of creating ran
 
 ### Problem definition version 1.3
 
-A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should be safe, have minimum weight, must be user friendly and portable. The cost of machine do not exceed 4000/-and user should select the design pattern and automatically it should draw a rangoli design which is inserted by the user within 5 minutes and machine able to indicate the process termination. 
+A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should store the rangoli powder and be portable. It must consume less time than manual drawing and also it should draw rangolis with different colours. The weight of the machine is to be 4 kg and the size of the rangoli should be 2*2 feet. The Machine should be automatic and the time limit of completion of rangoli is 5 minutes. Minimum 3 designs of rangoli are aslo necessary. The machine must enable the user to select rangoli patterns and it must be able to draw the selected pattern. Once the process is terminated it must give the indication of process termination.  
+
 
 
 
