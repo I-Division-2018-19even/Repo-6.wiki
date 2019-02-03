@@ -10,8 +10,8 @@
 2.|Do you want the machine to be portable?|yes|objective|
 3.|What should be the thickness of the rangoli drawn?|normal|objective|
 4.|Should it take less time than manual drawing?|yes|objective|
-5.|What should be the weight of the machine?|less than 4 kg|constraint|
-6.|How many colours are to be taken?| minimum 3 colours|constraint|
+5.|How many colours are to be taken?|Multicolour|objective|
+6.|What should be the weight of the machine?|less than 4 kg|constraint|
 7.|What should be the size of the rangoli?|Less than 2*2 feet|constraint|
 8.|What should be the budget?|Rs. 4000|constraint| 
 9.|Should it be automatic or semiautomatic?|automatic|constraint|
@@ -29,7 +29,7 @@
 ||Observation and from Lit.survey|Requirements
 |-|-|-
 1.|Based on the observation made it should be comfortable to use|user friendly|
-2.|||
+2.|On bases of the observations made the macine should be safe to use|Safety|
 
 ## Pair-wise Comparison Chart
 
