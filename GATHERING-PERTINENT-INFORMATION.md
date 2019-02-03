@@ -177,19 +177,21 @@ img.16
 
 ## Useful Components:
 
-Arduino:
+### Arduino:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg)  
 
 Arduino is an open source electronics platform based on easy to use hardware and software.Arduino Boards are able to read inputs light on a sensor,a finger on a button or a Twitter message -and turn it into an output-activatinng motor,turning on LED,publishing something online.You can tell your board what to do by sending a set of instructions to the microcontroller on the board.To do so do use the arduino programming language(based on writting ),and the Arduino Software(IDE),based on Processing.  
 
-Potentiometer:
+### Potentiometer:
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Potentiometer.jpg/220px-Potentiometer.jpg)
 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Potentiometer_cutaway_drawing.png/290px-Potentiometer_cutaway_drawing.png)
+
 A potntiometer  is a three terminal resistor with sliding or rotating contact that forms an adjustable voltage driver.If only two terminals are used,one end and the wiper,it acts as a variable resistor or rheostat.Potentiometers are commonly used to control electrical devices such as volume controls on audio equipment.Potentiometer operated by a mechanism can be used as position transducer. 
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Potentiometer_cutaway_drawing.png/290px-Potentiometer_cutaway_drawing.png)
+
  
 ![](https://4.imimg.com/data4/LW/QD/MY-125053/dc-motor-500x500.jpg)
 
