@@ -52,7 +52,7 @@ Multicolour|1|1|1|***|3|
 
 ### Problem definition version 1.1
  
-A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should be safe, should have minimum weight should be user friendly and should be portable.
+A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should to store the rangoli powder, should be portable, consume less time than manual drawing and should draw rangolis with different colours.  
 
 
 ## Constraints
