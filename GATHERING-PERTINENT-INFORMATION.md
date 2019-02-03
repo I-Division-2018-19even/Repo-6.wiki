@@ -251,7 +251,10 @@ WORKING PRINCIPLE - A LED is a two-lead semiconductor light source. It is a pn j
 A light emitting diode is a semiconductor light when current flows through it. electrons in semiconductor recombine with electron holes ,releasing energy into the form of photons. this effect  is called electroluminescence. the colour of the light is determined by the energy required for electrons to cross the band gap of the semiconductor.while light is obtained by using multiple semiconductors or light emitting phosphor on the semiconductor device.
 
 ### RELAY :
+
 ![](http://www.geeetech.com/wiki/images/1/1a/Relay_2.jpg)
+
+The Arduino Relay module allows a wide range of microcontroller such as Arduino,AVR,,PIC,ARM with digital outputs to control larger loads and devices like ACor DC motors,electromagnets,solenoids and incandescent light bulbs.This module is designed to be integrated with 2 relays that it is capable of control 2 relays.the relay shield use one QIANJI JQC-3F high quality relay with rated load7A/240V AC,10A/125V AC. The relay output stste is individually  indicated by a light emitting diode.
 
  
 ### REFERENCES 1:
