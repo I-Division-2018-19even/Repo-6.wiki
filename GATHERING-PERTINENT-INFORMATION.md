@@ -228,10 +228,10 @@ A potntiometer  is a three terminal resistor with sliding or rotating contact th
 * newMotorClamp.cdr 
 
 ### REFERENCES 2:
-1. 
-2. 
-3. 
-4. 
+1. https://www.youtube.com/watch?v=W8Rcg6IYPcU
+2. https://www.youtube.com/watch?v=f0ASGn7V-E8
+3. http://www.arduino.cc/en/Main/ArduinoBoardUno
+4. http://www.arduino.cc/en/Tutorial/HomePage
 
 ### REFERENCES 3:
 1. 
