@@ -194,12 +194,16 @@ Arduino is an open source electronics platform based on easy to use hardware and
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Potentiometer_cutaway_drawing.png/290px-Potentiometer_cutaway_drawing.png)
 
+WORKING PRINCIPLE - For a wire having uniform area of cross section and uniform composition. The potential drop is directly proportional to the length of wire. The above principle is valid when potentiometer is used in comparing the emfof two cells.
+
 A potntiometer  is a three terminal resistor with sliding or rotating contact that forms an adjustable voltage driver.If only two terminals are used,one end and the wiper,it acts as a variable resistor or rheostat.Potentiometers are commonly used to control electrical devices such as volume controls on audio equipment.Potentiometer operated by a mechanism can be used as position transducer. 
 
 
 ### DC motor
  
 ![](https://4.imimg.com/data4/LW/QD/MY-125053/dc-motor-500x500.jpg)
+
+WORKING PRINCIPLE - A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field,it experiences a mechanical force". 
 
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields.Nearly all types of DC motors have some internal mechanism either electromechanical or electronic to periodically change the direction of current flow in part of the motor. A DC motor's speed can b e controlled over a wide range,using either a variable suppy voltage or by changing the strength of current in its field windings. Small DC motors are usrd in tools,toys and appliances. The universal motor can operate on the direct current but is a light weight brushed motor used for portable power tools and appliances.
 
@@ -213,6 +217,8 @@ A Breadboard is a construction base for prototyping of electronics.It is also ca
 ### Stepper motor
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Stepper_Motor_11.jpg/220px-Stepper_Motor_11.jpg)
+
+WORKING PRINCIPLE - The operation of this motor works on the principle that unlike poles attract each other and like poles repel each other. Whwn thw stator windings are exited with a DC supply. it produces magnetic flux and establishes the North and South poles.
 
 A stepper motor is a brush less DC electric motor that divides a full rotation into a number of equal steps. The motor's
 position can then be commanded to move and hold at on of these steps without any posision sensor for feedback (an open-loop controller) as long as tje motor is carefully sized to the application in respect to torque and speed. Switched reluctance motors are very large stepping motors with a redused pole count and generally are closed loop commutated.     
