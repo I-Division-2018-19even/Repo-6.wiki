@@ -241,6 +241,8 @@ A resistor is a passsive two terminal electrical component that implements elect
 ### LED :
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/LED%2C_5mm%2C_green_%28en%29.svg/220px-LED%2C_5mm%2C_green_%28en%29.svg.png)
 
+WORKING PRINCIPLE - A LED is a two-lead semiconductor light source. It is a pn junction diode that emits light when activated. Whwn a suitable voltage is applied to the leads. electrons are able to recombine with electron holes within the device.releasing energy in the form of photons.
+
 ### RELAY :
 ![](http://www.geeetech.com/wiki/images/1/1a/Relay_2.jpg)
 
