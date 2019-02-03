@@ -236,12 +236,19 @@ An adapter/adaptor is a device that converts attributes of one electrical device
 A resistor is a passsive two terminal electrical component that implements electrical resistance as a circuit element.in electronic circuits,resistor are used to reduce current flow,adjust signal levels,to divide voltage,bias active elements and terminate transmission lines,among other uses.fixed resistors have resistances that only change slightly with temperature ,time or operating voltage.
 
 ### IC's:
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Voltage_Regulator.png/170px-Voltage_Regulator.png)
 
+An integrated circuit or monolithic integrated circuit is a set of electronic circuits on one small flat pieceof semiconductor material that is normally silicon.The integration of large number of tiny transistorsinto a small chip results in circuits that are orders of magnitude smaller,cheaper and faster than those constructed of discrete electronic components.
+
 ### LED :
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/LED%2C_5mm%2C_green_%28en%29.svg/220px-LED%2C_5mm%2C_green_%28en%29.svg.png)
 
+
 WORKING PRINCIPLE - A LED is a two-lead semiconductor light source. It is a pn junction diode that emits light when activated. Whwn a suitable voltage is applied to the leads. electrons are able to recombine with electron holes within the device.releasing energy in the form of photons.
+
+A light emitting diode is a semiconductor light when current flows through it. electrons in semiconductor recombine with electron holes ,releasing energy into the form of photons. this effect  is called electroluminescence. the colour of the light is determined by the energy required for electrons to cross the band gap of the semiconductor.while light is obtained by using multiple semiconductors or light emitting phosphor on the semiconductor device.
 
 ### RELAY :
 ![](http://www.geeetech.com/wiki/images/1/1a/Relay_2.jpg)
