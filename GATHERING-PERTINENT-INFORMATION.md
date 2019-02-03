@@ -285,11 +285,14 @@ SI.NO.|COMPONENTS|COST in Rs.|
  
 * newMotorClamp.cdr 
 
-### REFERENCES 2:
+### REFERENCES 2 :(DIY)
 1. https://www.youtube.com/watch?v=W8Rcg6IYPcU
 2. https://www.youtube.com/watch?v=f0ASGn7V-E8
 3. http://www.arduino.cc/en/Main/ArduinoBoardUno
 4. http://www.arduino.cc/en/Tutorial/HomePage
+5. https://youtu.be/KbzS2Yc_QR8
+6. https://youtu.be/maF2rqySy7I
+8. https://youtu.be/eudffGy1EMk
 
 ##  REFERENCES 3: 
  
