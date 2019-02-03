@@ -233,15 +233,27 @@ A potntiometer  is a three terminal resistor with sliding or rotating contact th
 3. http://www.arduino.cc/en/Main/ArduinoBoardUno
 4. http://www.arduino.cc/en/Tutorial/HomePage
 
-### REFERENCES 3:
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
-8. 
-
+##  REFERENCES 3: 
+ 
+1.  Rangoli website. [Online]. Available from URL: http://en.wikipedia.org/wiki/Rangoli, accessed on 12
+th
+ Feb. 2015. 
+2.  Yuxin Jing, et al. “ AndroRC: An Android Remote Control Car Unit  for Search Missions” , in Systems, Applications and Technology 
+Conference (LISAT), 2014 , pp. 1 – 5 
+3.  T. Gokyu, et al. “Development Of Wall Painting Robot” , in 13th ISARC, 1996, pp. 949-956 
+4.  Ijeoma W. Muzan,  et al. “Implementation of Industrial Robot for Painting Applications”, in International Symposium on Robotics and 
+Intelligent Sensors (IRIS), 2012 ,pp. 1329-1335 
+5.  Jit Sengupta, et al. “Multilayered Optical Feedback for Controlling Haptic Devices”, International Journal of Computer Science and 
+Network, Volume 3, Issue 6 (online), 2014 
+6.  Arduino, Arduino Leonardo [Online], Available: http://arduino.cc/en/Main/ArduinoBoardLeonardo, accessed on 10
+th
+ Jan. 2015. 
+7.  Zigbee,[Online], Available: http://en.wikipedia.org/wiki/ZigBee, accessed on 11
+th
+ Jan.2015.  
+8.  Dual H-bridge, [Online], Available: http://www.instructables.com/id/Arduino-Modules-L298N-Dual-H-Bridge-Motor-Controll/, accessed 
+on 10
+th
+ Jan. 2015. 
  
 
