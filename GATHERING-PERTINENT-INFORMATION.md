@@ -6,6 +6,8 @@
 
 * Everybody want to draw beautiful rangoli infront of their house but most of the time, due to scarcity of time they are unable to do so, that is why we want to develop a rangoli making machine in machine assignment.
 
+![img.1](https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Rangoli3.jpg/300px-Rangoli3.jpg)
+
 
 ## Existing Solutions 
 The existing solutions of the problems are:
