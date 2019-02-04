@@ -47,13 +47,13 @@ Multicolour|1|1|0|***|2|
 
 ## Design objectives
 
-1. Storage of powder
+1. Time taken is less than manual drawing
 
-2. Portable
+2. Multicolour
+ 
+3.  Portable
 
-3. Time taken is less than manual drawing
-
-4. Multicolour
+4. Storage of powder
 
 ### Problem definition version 1.1
  
