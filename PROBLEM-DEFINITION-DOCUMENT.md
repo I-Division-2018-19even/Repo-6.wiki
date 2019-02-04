@@ -42,8 +42,8 @@ Goals|Storage|Portable|Time efficient|Multicolour|score|
 -|-|-|-|-|-|
 Storage|***|0|0|0|0|
 Portable|1|***|0|0|1|
-Time efficient|1|1|***|0|2|
-Multicolour|1|1|1|***|3|
+Time efficient|1|1|***|1|3|
+Multicolour|1|1|0|***|2|
 
 ## Design objectives
 
