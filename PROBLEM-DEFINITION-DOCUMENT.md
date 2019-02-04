@@ -14,7 +14,7 @@
 3.|What should be the thickness of the rangoli drawn?|normal|objective|
 4.|Should it take less time than manual drawing?|yes|objective|
 5.|How many colours are to be taken?|Multicolour|objective|
-6.|Should it be automatic or semiautomatic?|automatic|constraint|
+6.|Should it be automatic or semiautomatic?|automatic|objective|
 7.|What should be the size of space to draw rangoli?|Less than 2*2 feet|constraint|
 8.|What should be the budget?| About Rs. 4000|constraint| 
 9.|What should be the weight of the machine?|less than 4 kg|constraint|
@@ -38,12 +38,12 @@
 
 ## Pair-wise Comparison Chart
 
-Goals|Storage|Portable|Time efficient|Multicolour|score|
+Goals|user friendly|Portable|Automatic|Multicolour|score|
 -|-|-|-|-|-|
-Storage|***|0|0|0|0|
-Portable|1|***|0|0|1|
-Time efficient|1|1|***|1|3|
-Multicolour|1|1|0|***|2|
+user friendly|***|1|1|1|3|
+Portable|0|***|1|1|2|
+Automatic|0|0|***|1|1|
+Multicolour|0|0|0|***|0|
 
 ## Design objectives
 
