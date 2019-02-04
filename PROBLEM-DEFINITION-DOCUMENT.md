@@ -18,10 +18,11 @@
 7.|What should be the budget?| About Rs. 4000|constraint| 
 8.|What should be the weight of the machine?|less than 4 kg|constraint|
 9.|How many Rangoli designs it should draw?|minimum 3 designs|constraint|
-10.|What is the role of user?|User should able to select rangoli pattern|function|
-11.|Should it store the rangoli powder?|yes|Function|
-12.|What is the interaction of machine with the code?|It should be able to sketch the pattern inserted in the code|function|
-13.|Should the process termination to be indicated?|yes|function|
+10.|What is the time limit for which it works properly|1 hour|constraint|  
+11.|What is the role of user?|User should able to select rangoli pattern|function|
+12.|Should it store the rangoli powder?|yes|Function|
+13.|What is the interaction of machine with the code?|It should be able to sketch the pattern inserted in the code|function|
+14.|Should the process termination to be indicated?|yes|function|
 
  
 
@@ -69,9 +70,11 @@ A boy in a upcoming rangoli competition wants to show his talent of creating ran
 
 4. Minimum 3 designs of rangoli are necessary.
 
+5. The machine should work properly for 1 hour.
+
 ### Problem definition version 1.2
 
-A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should be user friendly and be portable. It must be automatic and also it should draw rangolis with different colours. The weight of the machine is to be 4 kg and the size of the space to draw rangoli should be 2*2 feet. Minimum 3 designs of rangoli are also necessary.The cost of the machine should be about Rs. 4000.   
+A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should be user friendly and be portable. It must be automatic and also it should draw rangolis with different colours. The weight of the machine is to be 4 kg and the size of the space to draw rangoli should be 2*2 feet. Minimum 3 designs of rangoli are also necessary.The cost of the machine should be about Rs. 4000. The machine should also work properly for 1 hour.  
 
 
 ## Functions
