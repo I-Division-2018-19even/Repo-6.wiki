@@ -31,8 +31,9 @@
 
 ||Observation and from Lit.survey|Requirements
 |-|-|-
-1.|Based on the observation made it should be comfortable to use|user friendly|
-2.|On bases of the observations made the macine should be safe to use|Safety|
+1.|Based on the observation made it should be comfortable to use|User friendly|
+2.|On bases of the observations made the machine should be safe to use|Safety|
+3.|The machine should be aesthetically pleasing|Attractive|
 
 ## Pair-wise Comparison Chart
 
