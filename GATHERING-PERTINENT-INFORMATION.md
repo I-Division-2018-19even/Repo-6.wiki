@@ -61,8 +61,8 @@ SI.NO.|COMPONENTS OR PARTS USED|SPECIFICATION|COST|LINKS|
 12|Screw M4×14||50.00|
 13|Srew M4×30||20.00|
 14|Nut M4||50.00|
-15|Headless Set Screw M3x5||40.00
-16|Countersunk Screw M3x8||45.00
+15|Headless Set Screw M3x5||40.00|
+16|Countersunk Screw M3x8||45.00|
 17|RAMBo|CNC controller|7,500.00|http://www.ebay.in/itm/321311390969?aff_source=Sok-Goog
 18|12V 5A SMPS||450|http://www.ebay.in/itm/121926133252?aff_source=Sok-Goog
 
