@@ -2,8 +2,10 @@
 ## RANGOLI DRAWING MACHINE
 
 ## Case study
-### NEED STATEMENT - A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot.
-
+### 1. NEED STATEMENT - A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot.
+### 2. Designers: Apoorva,Arpita,Darshan,Shrinivas.
+### 3. Client: Prof. Madhu.
+### 4. Users: Customer.
 
 ||Questions|Answers|category
 |-|-|-|-
