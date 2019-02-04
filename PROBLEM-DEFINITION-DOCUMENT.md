@@ -15,7 +15,7 @@
 4.|Should it take less time than manual drawing?|yes|objective|
 5.|How many colours are to be taken?|Multicolour|objective|
 6.|What should be the weight of the machine?|less than 4 kg|constraint|
-7.|What should be the size of the rangoli?|Less than 2*2 feet|constraint|
+7.|What should be the size of space to sraw rangoli?|Less than 2*2 feet|constraint|
 8.|What should be the budget?|Rs. 4000|constraint| 
 9.|Should it be automatic or semiautomatic?|automatic|constraint|
 10.|What is the time limit for the completion of rangoli?|5 minutes|constraint|
@@ -66,7 +66,7 @@ A boy in a upcoming rangoli competition wants to show his talent of creating ran
 
 2. The size of the rangoli should be 2*2 feet.
 
-3. Cost of the Machine should be Rs.4000.
+3. Cost of the Machine should be about Rs.4000.
 
 4. Machine should be automatic.
 
@@ -76,7 +76,7 @@ A boy in a upcoming rangoli competition wants to show his talent of creating ran
 
 ### Problem definition version 1.2
 
-A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should store the rangoli powder and be portable. It must consume less time than manual drawing and also it should draw rangolis with different colours. The weight of the machine is to be 4 kg and the size of the rangoli should be 2*2 feet. The Machine should be automatic and the time limit of completion of rangoli is 5 minutes. Minimum 3 designs of rangoli are aslo necessary.   
+A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should store the rangoli powder and be portable. It must consume less time than manual drawing and also it should draw rangolis with different colours. The weight of the machine is to be 4 kg and the size of the space to draw rangoli should be 2*2 feet. The Machine should be automatic and the time limit of completion of a rangoli design is 5 minutes. Minimum 3 designs of rangoli are also necessary.The cost of the machine should be about Rs. 4000.   
 
 
 ## Functions
@@ -88,7 +88,7 @@ A boy in a upcoming rangoli competition wants to show his talent of creating ran
 
 ### Problem definition version 1.3
 
-A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should store the rangoli powder and be portable. It must consume less time than manual drawing and also it should draw rangolis with different colours. The weight of the machine is to be 4 kg and the size of the rangoli should be 2*2 feet. The Machine should be automatic and the time limit of completion of rangoli is 5 minutes. Minimum 3 designs of rangoli are aslo necessary. The machine must enable the user to select rangoli patterns and it must be able to draw the selected pattern. Once the process is terminated it must give the indication of process termination.  
+A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should store the rangoli powder and be portable. It must consume less time than manual drawing and also it should draw rangolis with different colours. The weight of the machine is to be 4 kg and the size of the space to draw a rangoli should be 2*2 feet. The Machine should be automatic and the time limit of completion of rangoli is 5 minutes. Minimum 3 designs of rangoli are aslo necessary. The cost of the machine should be about Rs. 4000. The machine must enable the user to select rangoli patterns and it must be able to draw the selected pattern. Once the process is terminated it must give the indication of process termination.  
 
 
 
