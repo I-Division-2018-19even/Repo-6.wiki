@@ -9,20 +9,19 @@
 
 ||Questions|Answers|category
 |-|-|-|-
-1.|Should it store the rangoli powder?|yes|Function|
-2.|Do you want the machine to be portable?|yes|objective|
-3.|What should be the thickness of the rangoli drawn?|normal|objective|
-4.|Should it take less time than manual drawing?|yes|objective|
-5.|How many colours are to be taken?|Multicolour|objective|
-6.|Should it be automatic or semiautomatic?|automatic|objective|
-7.|What should be the size of space to draw rangoli?|Less than 2*2 feet|constraint|
-8.|What should be the budget?| About Rs. 4000|constraint| 
-9.|What should be the weight of the machine?|less than 4 kg|constraint|
-10.
-11.|How many Rangoli designs it should draw?|minimum 3 designs|constraint|
-12.|What is the role of user?|User should able to select rangoli pattern|function|
-13.|What is the interaction of machine with the code?|It should be able to sketch the pattern inserted in the code|function|
-14.|Should the process termination to be indicated?|yes|function|
+1.|Do you want the machine to be portable?|yes|objective|
+2.|What should be the thickness of the rangoli drawn?|normal|objective|
+3.|Should it take less time than manual drawing?|yes|objective|
+4.|How many colours are to be taken?|Multicolour|objective|
+5.|Should it be automatic or semiautomatic?|automatic|objective|
+6.|What should be the size of space to draw rangoli?|Less than 2*2 feet|constraint|
+7.|What should be the budget?| About Rs. 4000|constraint| 
+8.|What should be the weight of the machine?|less than 4 kg|constraint|
+9.|How many Rangoli designs it should draw?|minimum 3 designs|constraint|
+10.|What is the role of user?|User should able to select rangoli pattern|function|
+11.|Should it store the rangoli powder?|yes|Function|
+12.|What is the interaction of machine with the code?|It should be able to sketch the pattern inserted in the code|function|
+13.|Should the process termination to be indicated?|yes|function|
 
  
 
