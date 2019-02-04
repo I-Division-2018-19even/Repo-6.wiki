@@ -14,10 +14,10 @@
 3.|What should be the thickness of the rangoli drawn?|normal|objective|
 4.|Should it take less time than manual drawing?|yes|objective|
 5.|How many colours are to be taken?|Multicolour|objective|
-6.|What should be the weight of the machine?|less than 4 kg|constraint|
+6.|Should it be automatic or semiautomatic?|automatic|constraint|
 7.|What should be the size of space to draw rangoli?|Less than 2*2 feet|constraint|
 8.|What should be the budget?| About Rs. 4000|constraint| 
-9.|Should it be automatic or semiautomatic?|automatic|constraint|
+9.|What should be the weight of the machine?|less than 4 kg|constraint|
 10.|What is the time limit for the completion of rangoli?|5 minutes|constraint|
 11.|How many Rangoli designs it should draw?|minimum 3 designs|constraint|
 12.|What is the role of user?|User should able to select rangoli pattern|function|
