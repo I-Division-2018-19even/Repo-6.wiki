@@ -34,6 +34,7 @@
 1.|Based on the observation made it should be comfortable to use|User friendly|
 2.|On bases of the observations made the machine should be safe to use|Safety|
 3.|The machine should be aesthetically pleasing|Attractive|
+4.|machine handling|any age|
 
 ## Pair-wise Comparison Chart
 
