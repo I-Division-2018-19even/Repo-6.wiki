@@ -13,11 +13,7 @@
 ![img.1](https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Rangoli3.jpg/300px-Rangoli3.jpg)
 
 
-
-## Existing Solutions 
-The existing solutions of the problems are:
-
-## 1.Rangavalli
+## Rangavalli
 
 WORKING:
 
@@ -72,7 +68,7 @@ SI.NO.|COMPONENTS OR PARTS USED|SPECIFICATION|COST|LINKS|
 
 
 
-## 2. RANGOLI MAKING ROBOT
+##  RANGOLI MAKING ROBOT
 
 AIM:To make a robot which can draw simple shapes on the floor.
 
@@ -147,7 +143,7 @@ AIM:To make a robot which can draw simple shapes on the floor.
 
 
 
-## 3.SMART STRUCTURE FOR AUTOMATED RANGOLI
+##  SMART STRUCTURE FOR AUTOMATED RANGOLI
  AIM:To make a machine which can draw  rangoli designs on the floor.
 
 ### Set up
@@ -260,8 +256,8 @@ SI.NO.|COMPONENTS|COST in Rs.|
 5.|LED bulbs|20.00|
 6.|IR sensors|60.00|
 7.|wires|90.00|
-8.|micro controller|67.00|
-9.|potentiometers|60.00|
+8.|dc motor|170
+9.|potentiometer|8.00|
 
  
 ### REFERENCES 1:
