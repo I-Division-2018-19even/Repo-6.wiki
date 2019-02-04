@@ -15,7 +15,7 @@
 4.|Should it take less time than manual drawing?|yes|objective|
 5.|How many colours are to be taken?|Multicolour|objective|
 6.|What should be the weight of the machine?|less than 4 kg|constraint|
-7.|What should be the size of space to sraw rangoli?|Less than 2*2 feet|constraint|
+7.|What should be the size of space to draw rangoli?|Less than 2*2 feet|constraint|
 8.|What should be the budget?| About Rs. 4000|constraint| 
 9.|Should it be automatic or semiautomatic?|automatic|constraint|
 10.|What is the time limit for the completion of rangoli?|5 minutes|constraint|
