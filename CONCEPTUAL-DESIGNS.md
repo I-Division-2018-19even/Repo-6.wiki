@@ -46,6 +46,7 @@ SI.No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 3.|mechanism|X-Y plotter|linkage with gears|wheels||
 |||![XY PLOTTER](https://user-images.githubusercontent.com/46929495/52659795-32419e00-2f24-11e9-9979-4097d8d310ee.jpg)|![GEAR LINK](https://user-images.githubusercontent.com/46929495/52659165-b4c95e00-2f22-11e9-8c1b-8eb14bfded4e.jpg)|||
 4.|Indication|LED|Display|Buzzer|Vibration| 
+|||![LED](https://user-images.githubusercontent.com/46929495/52659948-97958f00-2f24-11e9-9878-19dc6884dba0.jpg)|
 
 
 
