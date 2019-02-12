@@ -1,4 +1,6 @@
-# BLACK BOX
+# RANGOLI MAKING MACHINE
+
+##  BLACK BOX
 
 ![screenshot_2019-02-12-12-38-29-455_cn wps moffice_eng](https://user-images.githubusercontent.com/46934318/52618553-048d2400-2e54-11e9-880d-ed81d328c8e5.png)
 
@@ -24,7 +26,7 @@ SI.No.|USER INTERACTION|SYSTEM BEHAVIOR|
 4.|User Input|Start's drawing the pattern using differnt colours.|
 5.|User Input|After finishing the pattern, it will indicate the process termination.|
 
-# FUNCTION TREE
+# FUNCTIONS TREE
 
 ![screenshot_2019-02-12-18-17-17-777_cn wps moffice_eng](https://user-images.githubusercontent.com/46929495/52636900-d19a6d00-2ef3-11e9-851c-de58f90568f0.png)
 
@@ -39,18 +41,18 @@ SI.No.|USER INTERACTION|SYSTEM BEHAVIOR|
 
 SI.No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-|-|-|-|-|-|
-1.|Storage|pen|funnel|cone|small glue bottle|
-||| ![pen](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhaeLScNSunCkaEjPpsbdyz7fSGKD3DeqSDi6-gwAg1EAn97ucZw)|   ![funnel](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVYzCC43KLV3-ULyNesJyoZNIWA4OSEQ6J9BFtX4xQXY3sG601)|      ![cone](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrtf5UrBX-14XvmDWIsWu9uUOSR_TySmSd4oC-G4an9p3DqOUE)||
-2.|selection of pattern|button|system|mobile app|voice command|
-|||![button](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfpgufK8yCwVs1ux9HTjaUyapr8hfW1C9S4PxGhK_SeM0W-BVA)||||
-3.|mechanism|X-Y plotter|linkage with gears|wheels||
-|||![XY PLOTTER](https://user-images.githubusercontent.com/46929495/52659795-32419e00-2f24-11e9-9979-4097d8d310ee.jpg)|![GEAR LINK](https://user-images.githubusercontent.com/46929495/52659165-b4c95e00-2f22-11e9-8c1b-8eb14bfded4e.jpg)|||
-4.|Indication|LED|Display|Buzzer|Vibration| 
-|||![LED](https://user-images.githubusercontent.com/46929495/52659948-97958f00-2f24-11e9-9878-19dc6884dba0.jpg)|![DISPLAY](https://user-images.githubusercontent.com/46929495/52659956-9e240680-2f24-11e9-8b66-6f639e576101.jpg)|![BUZZER](https://user-images.githubusercontent.com/46929495/52660162-1db1d580-2f25-11e9-8005-9ddab0e2ac9c.jpg)|![VIBRATION](https://user-images.githubusercontent.com/46929495/52660473-be07fa00-2f25-11e9-839e-1124b64aa600.jpg)|
+1.||pen|funnel|cone|small glue bottle|
+||STORAGE| ![pen](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhaeLScNSunCkaEjPpsbdyz7fSGKD3DeqSDi6-gwAg1EAn97ucZw)|   ![funnel](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVYzCC43KLV3-ULyNesJyoZNIWA4OSEQ6J9BFtX4xQXY3sG601)|      ![cone](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrtf5UrBX-14XvmDWIsWu9uUOSR_TySmSd4oC-G4an9p3DqOUE)||
+2.||button|system|mobile app|voice command|
+||SELECTION OF PATTERNS|![button](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfpgufK8yCwVs1ux9HTjaUyapr8hfW1C9S4PxGhK_SeM0W-BVA)|||![VOICE COMMAND](https://user-images.githubusercontent.com/46929495/52660478-c2ccae00-2f25-11e9-839c-b15bd5f4e06e.jpg)|
+3.||X-Y plotter|linkage with gears|wheels||
+||MECHANISMS|![XY PLOTTER](https://user-images.githubusercontent.com/46929495/52659795-32419e00-2f24-11e9-9979-4097d8d310ee.jpg)|![GEAR LINK](https://user-images.githubusercontent.com/46929495/52659165-b4c95e00-2f22-11e9-8c1b-8eb14bfded4e.jpg)|||
+4.||LED|Display|Buzzer|Vibration| 
+||INDICATION|![LED](https://user-images.githubusercontent.com/46929495/52659948-97958f00-2f24-11e9-9878-19dc6884dba0.jpg)|![DISPLAY](https://user-images.githubusercontent.com/46929495/52659956-9e240680-2f24-11e9-8b66-6f639e576101.jpg)|![BUZZER](https://user-images.githubusercontent.com/46929495/52660162-1db1d580-2f25-11e9-8005-9ddab0e2ac9c.jpg)|![VIBRATION](https://user-images.githubusercontent.com/46929495/52660473-be07fa00-2f25-11e9-839e-1124b64aa600.jpg)|
 
 
 
-#  DESIGNS
+#  MACHINE DESIGNS
 
 ![DESIGN 1](https://user-images.githubusercontent.com/46929495/52657995-f73d6b80-2f1f-11e9-98ac-1b3063ed0457.jpg)
 
