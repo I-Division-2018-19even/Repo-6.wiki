@@ -39,6 +39,9 @@ SI.No.|USER INTERACTION|SYSTEM BEHAVIOR|
 
 SI.No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-|-|-|-|-|-|
-1.|Storage|pen|funnel|cone||
+1.|Storage|pen|funnel|cone|small glue bottle|
+2.|selection of pattern|button|system|mobile app|voice command|
+3.|mechanism|X-Y plotter|linkage with gears|wheels||
+4.|Indication|LED|Display|Buzzer|Vibration| 
  
 
