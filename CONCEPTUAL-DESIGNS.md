@@ -24,6 +24,10 @@ SI.No.|USER INTERACTION|SYSTEM BEHAVIOR|
 4.|User Input|Start's drawing the pattern using differnt colours.|
 5.|User Input|After finishing the pattern, it will indicate the process termination.|
 
+# FUNCTION TREE
+
+
+
 # GLASS BOX
 
 
