@@ -24,4 +24,8 @@ SI.No.|USER INTERACTION|SYSTEM BEHAVIOR|
 |||Start's drawing the pattern using differnt colours.|
 |||After finishing the pattern, it will indicate the process termination.|
 
+# GLASS BOX
+
+
+
 
