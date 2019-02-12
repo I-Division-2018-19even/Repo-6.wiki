@@ -40,8 +40,11 @@ SI.No.|USER INTERACTION|SYSTEM BEHAVIOR|
 SI.No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-|-|-|-|-|-|
 1.|Storage|pen|funnel|cone|small glue bottle|
+||| ![pen](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhaeLScNSunCkaEjPpsbdyz7fSGKD3DeqSDi6-gwAg1EAn97ucZw)|   ![funnel](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVYzCC43KLV3-ULyNesJyoZNIWA4OSEQ6J9BFtX4xQXY3sG601)|      ![cone](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrtf5UrBX-14XvmDWIsWu9uUOSR_TySmSd4oC-G4an9p3DqOUE)||
 2.|selection of pattern|button|system|mobile app|voice command|
+|||![button](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfpgufK8yCwVs1ux9HTjaUyapr8hfW1C9S4PxGhK_SeM0W-BVA)||||
 3.|mechanism|X-Y plotter|linkage with gears|wheels||
 4.|Indication|LED|Display|Buzzer|Vibration| 
- 
+
+
 
