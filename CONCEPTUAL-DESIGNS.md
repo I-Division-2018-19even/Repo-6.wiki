@@ -20,9 +20,9 @@ SI.No.|USER INTERACTION|SYSTEM BEHAVIOR|
 |-|-|-|
 1.|User will provide different colours of Rangoli powder.|Machine will store it.|
 2.|User will select the design pattern.|Machine will read the code.|
-3.|User Input||Accept's the code|
-4.|User Input||Start's drawing the pattern using differnt colours.|
-5.|User Input||After finishing the pattern, it will indicate the process termination.|
+3.|User Input|Accept's the code|
+4.|User Input|Start's drawing the pattern using differnt colours.|
+5.|User Input|After finishing the pattern, it will indicate the process termination.|
 
 # GLASS BOX
 
