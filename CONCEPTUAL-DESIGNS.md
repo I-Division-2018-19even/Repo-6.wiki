@@ -44,6 +44,7 @@ SI.No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 2.|selection of pattern|button|system|mobile app|voice command|
 |||![button](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfpgufK8yCwVs1ux9HTjaUyapr8hfW1C9S4PxGhK_SeM0W-BVA)||||
 3.|mechanism|X-Y plotter|linkage with gears|wheels||
+||||![GEAR LINK](https://user-images.githubusercontent.com/46929495/52659165-b4c95e00-2f22-11e9-8c1b-8eb14bfded4e.jpg)|||
 4.|Indication|LED|Display|Buzzer|Vibration| 
 
 
