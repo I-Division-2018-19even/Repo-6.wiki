@@ -1,6 +1,6 @@
 # BLACK BOX
 
-![screenshot_2019-02-12-12-38-29-455_cn wps moffice_eng](https://user-images.githubusercontent.com/46934318/52618553-048d2400-2e54-11e9-880d-ed81d328c8e5.png))
+![screenshot_2019-02-12-12-38-29-455_cn wps moffice_eng](https://user-images.githubusercontent.com/46934318/52618553-048d2400-2e54-11e9-880d-ed81d328c8e5.png)
 
 
 
