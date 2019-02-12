@@ -44,7 +44,7 @@ SI.No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 1.||pen|funnel|cone|small glue bottle|
 ||STORAGE| ![pen](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhaeLScNSunCkaEjPpsbdyz7fSGKD3DeqSDi6-gwAg1EAn97ucZw)|   ![funnel](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVYzCC43KLV3-ULyNesJyoZNIWA4OSEQ6J9BFtX4xQXY3sG601)|      ![cone](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrtf5UrBX-14XvmDWIsWu9uUOSR_TySmSd4oC-G4an9p3DqOUE)||
 2.||button|system|mobile app|voice command|
-||SELECTION OF PATTERNS|![button](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfpgufK8yCwVs1ux9HTjaUyapr8hfW1C9S4PxGhK_SeM0W-BVA)|||![VOICE COMMAND](https://user-images.githubusercontent.com/46929495/52660478-c2ccae00-2f25-11e9-839c-b15bd5f4e06e.jpg)|
+||SELECTION OF PATTERNS|![button](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfpgufK8yCwVs1ux9HTjaUyapr8hfW1C9S4PxGhK_SeM0W-BVA)|![SYSTEM](https://user-images.githubusercontent.com/46929495/52661097-3e7b2a80-2f27-11e9-8098-e759005bfd5d.jpg)||![VOICE COMMAND](https://user-images.githubusercontent.com/46929495/52660478-c2ccae00-2f25-11e9-839c-b15bd5f4e06e.jpg)|![SYSTEM](https://user-images.githubusercontent.com/46929495/52661097-3e7b2a80-2f27-11e9-8098-e759005bfd5d.jpg)
 3.||X-Y plotter|linkage with gears|wheels||
 ||MECHANISMS|![XY PLOTTER](https://user-images.githubusercontent.com/46929495/52659795-32419e00-2f24-11e9-9979-4097d8d310ee.jpg)|![GEAR LINK](https://user-images.githubusercontent.com/46929495/52659165-b4c95e00-2f22-11e9-8c1b-8eb14bfded4e.jpg)|||
 4.||LED|Display|Buzzer|Vibration| 
