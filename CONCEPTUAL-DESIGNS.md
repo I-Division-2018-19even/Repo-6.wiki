@@ -27,4 +27,4 @@ SI.No.|USER INTERACTION|SYSTEM BEHAVIOR|
 # GLASS BOX
 
 
-(![screenshot_2019-02-12-12-41-15-749_cn wps moffice_eng](https://user-images.githubusercontent.com/46934318/52618810-b4fb2800-2e54-11e9-9138-c2e4331fc536.png)
+![screenshot_2019-02-12-12-41-15-749_cn wps moffice_eng](https://user-images.githubusercontent.com/46934318/52618810-b4fb2800-2e54-11e9-9138-c2e4331fc536.png)
