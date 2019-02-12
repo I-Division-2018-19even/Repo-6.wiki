@@ -50,3 +50,6 @@ SI.No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 
 #  DESIGNS
 
+![DESIGN 1](https://user-images.githubusercontent.com/46929495/52657995-f73d6b80-2f1f-11e9-98ac-1b3063ed0457.jpg)
+
+
