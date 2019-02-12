@@ -54,3 +54,6 @@ SI.No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 
 
 ![DESIGN 2](https://user-images.githubusercontent.com/46929495/52658396-eb05de00-2f20-11e9-8fea-4d797387a88c.jpg)
+
+
+
