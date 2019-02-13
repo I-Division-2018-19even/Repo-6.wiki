@@ -38,7 +38,7 @@ SI.No|USER INTERACTION|SYSTEM BEHAVIOR|
 
 # FUNCTIONS TREE
 
-![screenshot_2019-02-13-09-41-48-835_cn wps moffice_eng](https://user-images.githubusercontent.com/46929495/52686829-714c0f80-2f75-11e9-9120-601f7e0dee33.png)
+![screenshot_2019-02-13-10-54-05-234_cn wps moffice_eng](https://user-images.githubusercontent.com/46929495/52688805-eb809200-2f7d-11e9-966f-22723154bd55.png)
 
 
 # GLASS BOX
