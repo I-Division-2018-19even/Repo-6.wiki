@@ -39,7 +39,7 @@ SI.No.|USER INTERACTION|SYSTEM BEHAVIOR|
 # GLASS BOX
 
 
-![screenshot_2019-02-12-12-41-15-749_cn wps moffice_eng](https://user-images.githubusercontent.com/46934318/52618810-b4fb2800-2e54-11e9-9138-c2e4331fc536.png)
+![](![screenshot_2019-02-13-08-16-02-753_cn wps moffice_eng](https://user-images.githubusercontent.com/46934318/52683227-0c51d480-2ef7-11e9-997f-2b235b06c2ce.png))
 
 
 # MORPHOLOGICAL CHART
