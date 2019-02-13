@@ -23,13 +23,18 @@ A boy in a upcoming rangoli competition wants to show his talent of creating ran
 
 
 # USER INTERACTION - SYSTEM BEHAVIOR TABLE
+### STORING RANGOLI POWDER
 SI.No.|USER INTERACTION|SYSTEM BEHAVIOR|
 |-|-|-|
 1.|User will provide different colours of Rangoli powder.|Machine will store it.|
+
+### SELECTION OF PATTERN 
+SI.No|USER INTERACTION|SYSTEM BEHAVIOR|
+|-|-|-|
 2.|User will select the design pattern.|Machine will read the code.|
-3.|User Input|Accept's the code|
-4.|User Input|Start's drawing the pattern using differnt colours.|
-5.|User Input|After finishing the pattern, it will indicate the process termination.|
+|||Accept's the code|
+|||Start's drawing the pattern using differnt colours.|
+|||After finishing the pattern, it will indicate the process termination.|
 
 # FUNCTIONS TREE
 
