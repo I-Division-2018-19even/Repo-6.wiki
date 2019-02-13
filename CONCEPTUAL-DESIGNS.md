@@ -50,14 +50,14 @@ SI.No|USER INTERACTION|SYSTEM BEHAVIOR|
 
 SI.No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |-|-|-|-|-|-|
-1.||pen|funnel|cone|small glue bottle|
-||STORAGE| ![pen](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhaeLScNSunCkaEjPpsbdyz7fSGKD3DeqSDi6-gwAg1EAn97ucZw)|   ![funnel](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVYzCC43KLV3-ULyNesJyoZNIWA4OSEQ6J9BFtX4xQXY3sG601)|      ![cone](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrtf5UrBX-14XvmDWIsWu9uUOSR_TySmSd4oC-G4an9p3DqOUE)|![GLUE BOTTLE](https://user-images.githubusercontent.com/46929495/52661472-27890800-2f28-11e9-97fd-42d0eaeaf79c.jpg)|
-2.||button|system|mobile app|voice command|
-||SELECTION OF PATTERNS|![button](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfpgufK8yCwVs1ux9HTjaUyapr8hfW1C9S4PxGhK_SeM0W-BVA)|![SYSTEM](https://user-images.githubusercontent.com/46929495/52661097-3e7b2a80-2f27-11e9-8098-e759005bfd5d.jpg)|![MOB APP](https://user-images.githubusercontent.com/46929495/52661725-aaaa5e00-2f28-11e9-8f79-97b237f4ba90.jpg)|![VOICE COMMAND](https://user-images.githubusercontent.com/46929495/52660478-c2ccae00-2f25-11e9-839c-b15bd5f4e06e.jpg)|![SYSTEM](https://user-images.githubusercontent.com/46929495/52661097-3e7b2a80-2f27-11e9-8098-e759005bfd5d.jpg)
-3.||X-Y plotter|linkage with gears|wheels||
-||MECHANISMS|![XY PLOTTER](https://user-images.githubusercontent.com/46929495/52659795-32419e00-2f24-11e9-9979-4097d8d310ee.jpg)|![GEAR LINK](https://user-images.githubusercontent.com/46929495/52659165-b4c95e00-2f22-11e9-8c1b-8eb14bfded4e.jpg)|![WHEELS](https://user-images.githubusercontent.com/46929495/52662153-a16dc100-2f29-11e9-8932-34dee10c0771.jpg)||
-4.||LED|Display|Buzzer|Vibration| 
-||INDICATION|![LED](https://user-images.githubusercontent.com/46929495/52659948-97958f00-2f24-11e9-9878-19dc6884dba0.jpg)|![DISPLAY](https://user-images.githubusercontent.com/46929495/52659956-9e240680-2f24-11e9-8b66-6f639e576101.jpg)|![BUZZER](https://user-images.githubusercontent.com/46929495/52660162-1db1d580-2f25-11e9-8005-9ddab0e2ac9c.jpg)|![VIBRATION](https://user-images.githubusercontent.com/46929495/52660473-be07fa00-2f25-11e9-839e-1124b64aa600.jpg)|
+1.|STORAGE|pen|funnel|cone|small glue bottle|
+||| ![pen](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhaeLScNSunCkaEjPpsbdyz7fSGKD3DeqSDi6-gwAg1EAn97ucZw)|   ![funnel](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVYzCC43KLV3-ULyNesJyoZNIWA4OSEQ6J9BFtX4xQXY3sG601)|      ![cone](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrtf5UrBX-14XvmDWIsWu9uUOSR_TySmSd4oC-G4an9p3DqOUE)|![GLUE BOTTLE](https://user-images.githubusercontent.com/46929495/52661472-27890800-2f28-11e9-97fd-42d0eaeaf79c.jpg)|
+2.|SELECTION OF PATTERNS|button|system|mobile app|voice command|
+|||![button](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfpgufK8yCwVs1ux9HTjaUyapr8hfW1C9S4PxGhK_SeM0W-BVA)|![SYSTEM](https://user-images.githubusercontent.com/46929495/52661097-3e7b2a80-2f27-11e9-8098-e759005bfd5d.jpg)|![MOB APP](https://user-images.githubusercontent.com/46929495/52661725-aaaa5e00-2f28-11e9-8f79-97b237f4ba90.jpg)|![VOICE COMMAND](https://user-images.githubusercontent.com/46929495/52660478-c2ccae00-2f25-11e9-839c-b15bd5f4e06e.jpg)|![SYSTEM](https://user-images.githubusercontent.com/46929495/52661097-3e7b2a80-2f27-11e9-8098-e759005bfd5d.jpg)
+3.|DRAWING|X-Y plotter|linkage with gears|wheels|Linkage|
+|||![XY PLOTTER](https://user-images.githubusercontent.com/46929495/52659795-32419e00-2f24-11e9-9979-4097d8d310ee.jpg)|![GEAR LINK](https://user-images.githubusercontent.com/46929495/52659165-b4c95e00-2f22-11e9-8c1b-8eb14bfded4e.jpg)|![WHEELS](https://user-images.githubusercontent.com/46929495/52662153-a16dc100-2f29-11e9-8932-34dee10c0771.jpg)|![linkage](https://user-images.githubusercontent.com/46934911/52688207-7318d180-2f7b-11e9-928f-dd75208b6c98.jpg)|
+4.|INDICATION|LED|Display|Buzzer|Vibration| 
+|||![LED](https://user-images.githubusercontent.com/46929495/52659948-97958f00-2f24-11e9-9878-19dc6884dba0.jpg)|![DISPLAY](https://user-images.githubusercontent.com/46929495/52659956-9e240680-2f24-11e9-8b66-6f639e576101.jpg)|![BUZZER](https://user-images.githubusercontent.com/46929495/52660162-1db1d580-2f25-11e9-8005-9ddab0e2ac9c.jpg)|![VIBRATION](https://user-images.githubusercontent.com/46929495/52660473-be07fa00-2f25-11e9-839e-1124b64aa600.jpg)|
 
 
 
@@ -67,7 +67,6 @@ SI.No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 ![DESIGN 4](https://user-images.githubusercontent.com/46929495/52658905-34a2f880-2f22-11e9-9cc1-ccf0f6ceaf94.jpg)
 
 
-![DESIGN 3](https://user-images.githubusercontent.com/46929495/52658614-86974e80-2f21-11e9-8651-f366f7a83438.jpg)
 
 
 ![DESIGN 1](https://user-images.githubusercontent.com/46929495/52657995-f73d6b80-2f1f-11e9-98ac-1b3063ed0457.jpg)
