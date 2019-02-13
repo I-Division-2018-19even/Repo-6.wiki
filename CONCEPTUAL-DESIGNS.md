@@ -1,5 +1,10 @@
 # RANGOLI DRAWING MACHINE
 
+## PROBLEM DEFINITION
+
+A boy in a upcoming rangoli competition wants to show his talent of creating rangoli with a robot which should be user friendly and be portable. It must be automatic and also it should draw rangolis with different colours. The weight of the machine is to be 4 kg and the size of the space to draw a rangoli should be 2*2 feet.  Minimum 3 designs of rangoli are aslo necessary. The cost of the machine should be about Rs. 4000. The machine should be able to select rangoli patterns and it must be able to draw the selected pattern. The machine should also store the rangoli powder and Once the process is terminated it must give the indication of process termination.  
+
+
 ##  BLACK BOX
 
 ![screenshot_2019-02-12-12-38-29-455_cn wps moffice_eng](https://user-images.githubusercontent.com/46934318/52618553-048d2400-2e54-11e9-880d-ed81d328c8e5.png)
