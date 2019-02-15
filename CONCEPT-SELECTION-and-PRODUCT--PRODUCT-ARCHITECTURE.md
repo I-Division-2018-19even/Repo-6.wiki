@@ -21,3 +21,23 @@ Multi Colour|
 Total|
 
 The Best Concept Selected is- 
+
+# Justification
+Design Idea No.|Objective|Score Given|Justification|
+-|-|-|-|
+1 |User Friendly|
+  ||Portable|
+  ||Automatic|
+  ||Multi Colour|
+2 |User Friendly|
+  ||Portable|
+  ||Automatic|
+  ||Multi Colour|
+3 |User Friendly|
+  ||Portable|
+  ||Automatic|
+  ||Multi Colour|
+4 |User Friendly|
+  ||Portable|
+  ||Automatic|
+  ||Multi Colour|
