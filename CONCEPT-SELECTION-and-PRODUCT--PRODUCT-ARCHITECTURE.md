@@ -51,3 +51,37 @@ Design Idea No.|Objective|Score Given|Justification|
   ||Portable|6|
   ||Automatic|-5|
   ||Multi Colour|0|
+
+
+subsystem 1
+
+
+-|sub system 2|sub system 3|
+-|-|-|
+energy interaction|
+data interaction|
+material interaction|
+spatial interaction|
+explation:
+
+subsystem 2
+
+
+-|sub system 1|sub system 3|
+-|-|-|
+energy interaction|
+data interaction|
+material interaction|
+spatial interaction|
+explation:
+
+subsystem 3
+
+
+-|sub system 1|sub system 2|
+-|-|-|
+energy interaction|
+data interaction|
+material interaction|
+spatial interaction|
+explation:
