@@ -59,37 +59,40 @@ SL.No|sub system name|
 -|-|
 1|input system|
 2|processing unit|
-3|out system|
+3|output system|
 
-subsystem 1
+### subsystem 1
 
 
--|sub system 2|sub system 3|
+||sub system 2|sub system 3|
 -|-|-|
 energy interaction|1|1|
 data interaction|1|0|
 material interaction|1|0|
 spatial interaction|1|0|
-explation:
 
-subsystem 2
+### Explanation:
+
+### subsystem 2
 
 
--|sub system 1|sub system 3|
+||sub system 1|sub system 3|
 -|-|-|
 energy interaction|1|1|
 data interaction|1|0|
 material interaction|1|1|
 spatial interaction|1|1|
-explation:
 
-subsystem 3
+### Explanation:
+
+### subsystem 3
 
 
--|sub system 1|sub system 2|
+||sub system 1|sub system 2|
 -|-|-|
 energy interaction|0|1|
 data interaction|0|0|
 material interaction|0|1|
 spatial interaction|0|1|
-explation:
+
+### Explanation:
