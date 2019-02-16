@@ -53,15 +53,23 @@ Design Idea No.|Objective|Score Given|Justification|
   ||Multi Colour|0|
 
 
+Identified sub system list:
+
+SL.No|sub system name|
+-|-|
+1|input system|
+2|processing unit|
+3|out system|
+
 subsystem 1
 
 
 -|sub system 2|sub system 3|
 -|-|-|
-energy interaction|
-data interaction|
-material interaction|
-spatial interaction|
+energy interaction|1|1|
+data interaction|1|0|
+material interaction|1|0|
+spatial interaction|1|0|
 explation:
 
 subsystem 2
@@ -69,10 +77,10 @@ subsystem 2
 
 -|sub system 1|sub system 3|
 -|-|-|
-energy interaction|
-data interaction|
-material interaction|
-spatial interaction|
+energy interaction|1|1|
+data interaction|1|0|
+material interaction|1|1|
+spatial interaction|1|1|
 explation:
 
 subsystem 3
@@ -80,8 +88,8 @@ subsystem 3
 
 -|sub system 1|sub system 2|
 -|-|-|
-energy interaction|
-data interaction|
-material interaction|
-spatial interaction|
+energy interaction|0|1|
+data interaction|0|0|
+material interaction|0|1|
+spatial interaction|0|1|
 explation:
