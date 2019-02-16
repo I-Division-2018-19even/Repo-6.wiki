@@ -64,8 +64,7 @@ SI.No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 #  MACHINE DESIGNS
 
 
-![DESIGN 4](https://user-images.githubusercontent.com/46929495/52658905-34a2f880-2f22-11e9-9cc1-ccf0f6ceaf94.jpg)
-
+![design 4](https://user-images.githubusercontent.com/46934318/52895217-30563400-31dd-11e9-8768-2e8ab6844b9f.jpg)
 
 
 
@@ -73,7 +72,6 @@ SI.No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 
 
 ![DESIGN 2](https://user-images.githubusercontent.com/46929495/52658396-eb05de00-2f20-11e9-8fea-4d797387a88c.jpg)
-
 
 
 
