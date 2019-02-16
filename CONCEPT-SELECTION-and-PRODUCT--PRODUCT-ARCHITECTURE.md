@@ -1,10 +1,10 @@
 # Weightage Assigned To Prioritised Objrctives
 OBJECTIVES|WEIGHTAGE|
 -|-|
-User Friendly|
-Portable|
-Automatic|
-Multicolour|
+User Friendly|8|
+Portable|6|
+Automatic|5|
+Multicolour|3|
 
 
 
@@ -12,32 +12,42 @@ Multicolour|
 # PUGH Chart
 Objective|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 -|-|-|-|-|-|
-User Friendly|
-Portable|
-Automatic|
-Multi Colour|
-+Score|
--Score|
-Total|
+User Friendly|8|Datum|+|0|0|
+Portable|6|Datum|+|+|+|
+Automatic|5|Datum|0|0|-|
+Multi Colour|3|Datum|0|-|0|
++Score|-|0|+14|+6|+6|
+-Score|-|0|0|-3|-5|
+Total|22|0|+14|+3|+1|
 
 The Best Concept Selected is- 
 
 # Justification
 Design Idea No.|Objective|Score Given|Justification|
 -|-|-|-|
-1 |User Friendly|
-  ||Portable|
-  ||Automatic|
-  ||Multi Colour|
-2 |User Friendly|
-  ||Portable|
-  ||Automatic|
-  ||Multi Colour|
-3 |User Friendly|
-  ||Portable|
-  ||Automatic|
-  ||Multi Colour|
-4 |User Friendly|
-  ||Portable|
-  ||Automatic|
-  ||Multi Colour|
+1 |User Friendly|0|
+  ||Portable|0|
+  ||Automatic|0|
+  ||Multi Colour|0|
+
+
+Design Idea No.|Objective|Score Given|Justification|
+-|-|-|-|
+2 |User Friendly|8|
+  ||Portable|6|
+  ||Automatic|0|
+  ||Multi Colour|0|
+
+Design Idea No.|Objective|Score Given|Justification|
+-|-|-|-|
+3 |User Friendly|0|
+  ||Portable|6|
+  ||Automatic|0|
+  ||Multi Colour|-3|
+
+Design Idea No.|Objective|Score Given|Justification|
+-|-|-|-|
+4 |User Friendly|0|
+  ||Portable|6|
+  ||Automatic|-5|
+  ||Multi Colour|0|
