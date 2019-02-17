@@ -20,7 +20,7 @@ Multi Colour|3|Datum|0|-|0|
 -Score|-|0|0|-3|-5|
 Total|22|0|+14|+3|+1|
 
-The Best Concept Selected is- 
+The Best Concept Selected is-Design Idea 2
 
 # Justification
 Design Idea No.|Objective|Score Given|Justification|
