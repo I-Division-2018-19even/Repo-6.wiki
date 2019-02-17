@@ -33,24 +33,24 @@ Design Idea No.|Objective|Score Given|Justification|
 
 Design Idea No.|Objective|Score Given|Justification|
 -|-|-|-|
-2 |User Friendly|8|
-  ||Portable|6|
-  ||Automatic|0|
-  ||Multi Colour|0|
+2 |User Friendly|8||
+  ||Portable|6|It is small in size and has low weight compared to datum|
+  ||Automatic|0|It is as automatic as datum|
+  ||Multi Colour|0|It can draw multicoloured designs as datum|
 
 Design Idea No.|Objective|Score Given|Justification|
 -|-|-|-|
-3 |User Friendly|0|
-  ||Portable|6|
-  ||Automatic|0|
-  ||Multi Colour|-3|
+3 |User Friendly|0|As user friendly as datum|
+  ||Portable|6|It has small size and in movable as compared to datum|
+  ||Automatic|0|it is as automatic as datum|
+  ||Multi Colour|-3|cannot draw more accurate multicoloured designs as datum|
 
 Design Idea No.|Objective|Score Given|Justification|
 -|-|-|-|
-4 |User Friendly|0|
-  ||Portable|6|
-  ||Automatic|-5|
-  ||Multi Colour|0|
+4 |User Friendly|0|It is as user friendly as datum|
+  ||Portable|6|It has small size and has low weight compared to datum|
+  ||Automatic|-5|Cannot borders automatically|
+  ||Multi Colour|0|It can draw multicoloured designs as datum|
 
 
 Identified sub system list:
