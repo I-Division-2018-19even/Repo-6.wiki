@@ -1,4 +1,4 @@
-# Weightage Assigned To Prioritised Objrctives
+# Weightage Assigned To Prioritised Objectives
 OBJECTIVES|WEIGHTAGE|
 -|-|
 User Friendly|8|
