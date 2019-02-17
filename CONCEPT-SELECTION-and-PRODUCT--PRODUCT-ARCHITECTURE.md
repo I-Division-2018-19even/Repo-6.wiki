@@ -25,10 +25,10 @@ The Best Concept Selected is-
 # Justification
 Design Idea No.|Objective|Score Given|Justification|
 -|-|-|-|
-1 |User Friendly|0|
-  ||Portable|0|
-  ||Automatic|0|
-  ||Multi Colour|0|
+1 |User Friendly|0|Datum|
+  ||Portable|0|Datum|
+  ||Automatic|0|Datum|
+  ||Multi Colour|0|Datum|
 
 
 Design Idea No.|Objective|Score Given|Justification|
