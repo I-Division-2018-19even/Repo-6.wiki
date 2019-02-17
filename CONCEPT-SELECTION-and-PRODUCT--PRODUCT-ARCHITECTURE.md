@@ -90,7 +90,7 @@ spatial interaction|1|1|
 
 ||sub system 1|sub system 2|
 -|-|-|
-energy interaction|0|1|
+energy interaction|1|1|
 data interaction|0|0|
 material interaction|0|1|
 spatial interaction|0|1|
