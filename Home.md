@@ -2,7 +2,8 @@ Welcome to the Repo-6 wiki!
 
 Identified sub system list:
 
-SL.No	sub system name
+SL.No|sub system name
+-|-|
 1	
 2
 
