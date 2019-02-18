@@ -82,9 +82,13 @@ data interaction|1|0|
 material interaction|1|0|
 spatial interaction|1|0|
 
-### Explanation: 
+### Explanation: Between subsystem 1 and subsystem 2:
+* There is flow of electrical energy
+* 
 
-### subsystem 2
+ 
+
+### subsystem 
 
 
 ||sub system 1|sub system 3|
