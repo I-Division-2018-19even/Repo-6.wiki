@@ -33,7 +33,7 @@ Design Idea No.|Objective|Score Given|Justification|
 
 Design Idea No.|Objective|Score Given|Justification|
 -|-|-|-|
-2 |User Friendly|8||
+2 |User Friendly|8|because of smaller size,it is easy to use than datum.|
   ||Portable|6|It is small in size and has low weight compared to datum|
   ||Automatic|0|It is as automatic as datum|
   ||Multi Colour|0|It can draw multicoloured designs as datum|
@@ -54,7 +54,7 @@ Design Idea No.|Objective|Score Given|Justification|
 
 
 
-The Best Concept Selected is-Design Idea 2
+## The Best Concept Selected is-Design Idea 2
 
 
 ![img2](https://user-images.githubusercontent.com/46934318/52923755-48e65b80-334f-11e9-897a-b9139e13fd24.jpg)
