@@ -54,7 +54,7 @@ Design Idea No.|Objective|Score Given|Justification|
 
 
 
-The Best Concept Selected is-### Design Idea 2
+The Best Concept Selected is-Design Idea 2
 
 
 ![img2](https://user-images.githubusercontent.com/46934318/52923755-48e65b80-334f-11e9-897a-b9139e13fd24.jpg)
@@ -82,7 +82,9 @@ data interaction|1|0|
 material interaction|1|0|
 spatial interaction|1|0|
 
-### Explanation: Between subsystem 1 and subsystem 2:
+### Explanation: 
+
+Between subsystem 1 and subsystem 2:
 * There is flow of electrical energy
 *  Programmes
 * Rangoli powder 
@@ -101,7 +103,9 @@ data interaction|1|0|
 material interaction|1|1|
 spatial interaction|1|1|
 
-### Explanation:  Between subsystem 2 and subsystem 1
+### Explanation:  
+
+Between subsystem 2 and subsystem 1
 * There is flow of electrical energy
 *  Programmes
 * Rangoli powder
@@ -120,7 +124,9 @@ data interaction|0|0|
 material interaction|0|1|
 spatial interaction|0|1|
 
-### Explanation: Between subsystem 3 and subsystem 1
+### Explanation: 
+
+Between subsystem 3 and subsystem 1
 
 * Flow of electrical energy 
 
