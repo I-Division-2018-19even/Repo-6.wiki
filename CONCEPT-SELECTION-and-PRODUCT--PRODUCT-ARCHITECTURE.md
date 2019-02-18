@@ -66,6 +66,7 @@ Design Idea No.|Objective|Score Given|Justification|
 
 ![](https://user-images.githubusercontent.com/46934318/52932708-b5c11c00-3376-11e9-86b6-46a3ba0dac3c.jpg)
 
+
 ## Identified sub system list:
 
 SL.No|sub system name|
