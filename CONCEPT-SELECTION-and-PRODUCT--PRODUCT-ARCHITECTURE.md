@@ -59,6 +59,11 @@ The Best Concept Selected is-Design Idea 2
 
 ![img2](https://user-images.githubusercontent.com/46934318/52923755-48e65b80-334f-11e9-897a-b9139e13fd24.jpg)
 
+
+### Components
+
+![](https://user-images.githubusercontent.com/46934318/52928050-ba300980-3363-11e9-9f18-e1a6a3eac247.jpg)
+
 ## Identified sub system list:
 
 SL.No|sub system name|
