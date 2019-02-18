@@ -8,9 +8,8 @@ SL.No	sub system name
 
 ### subsystem 1
 
-
 ||sub system 2|
--|-|-|
+-|-|
 energy interaction|1|
 data interaction|1|
 material interaction|1|
