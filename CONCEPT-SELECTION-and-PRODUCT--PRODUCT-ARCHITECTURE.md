@@ -88,6 +88,7 @@ Between subsystem 1 and subsystem 2:
 * There is flow of electrical energy
 *  Programmes
 * Rangoli powder 
+* There is spatial interaction
  
 Between subsystem 1 and subsystem 3
 
@@ -113,6 +114,7 @@ Between subsystem 2 and subsystem 1
 Between Subsystem 2 and subsystem 3
 * There is flow electrical energy
 * Rangoli powder 
+* There is spatial interaction
 
 ### subsystem 3
 
