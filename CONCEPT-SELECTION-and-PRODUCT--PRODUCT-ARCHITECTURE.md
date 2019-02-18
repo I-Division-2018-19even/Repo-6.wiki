@@ -64,7 +64,8 @@ Design Idea No.|Objective|Score Given|Justification|
 
 ### Components
 
-![](https://user-images.githubusercontent.com/46934318/52932708-b5c11c00-3376-11e9-86b6-46a3ba0dac3c.jpg)
+
+![](https://user-images.githubusercontent.com/46929495/52944420-5a525680-3395-11e9-9af4-6d147a366a46.jpg)
 
 
 ## Identified sub system list:
@@ -113,6 +114,7 @@ Between subsystem 2 and subsystem 1
 * There is flow of electrical energy
 *  Programmes
 * Rangoli powder
+* There is spatial interaction
 
 Between Subsystem 2 and subsystem 3
 * There is flow electrical energy
@@ -139,4 +141,5 @@ Between subsystem 3 and subsystem 2
 
 * There is flow electrical energy
 * Rangoli powder
+* There is spatial interaction.
 
