@@ -82,7 +82,7 @@ data interaction|1|0|
 material interaction|1|0|
 spatial interaction|1|0|
 
-### Explanation:
+### Explanation: 
 
 ### subsystem 2
 
