@@ -62,7 +62,7 @@ The Best Concept Selected is-Design Idea 2
 
 ### Components
 
-![](https://user-images.githubusercontent.com/46934318/52928050-ba300980-3363-11e9-9f18-e1a6a3eac247.jpg)
+![](https://user-images.githubusercontent.com/46934318/52932708-b5c11c00-3376-11e9-86b6-46a3ba0dac3c.jpg)
 
 ## Identified sub system list:
 
