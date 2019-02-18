@@ -20,7 +20,7 @@ Multi Colour|3|Datum|0|-|0|
 -Score|-|0|0|-3|-5|
 Total|22|0|+14|+3|+1|
 
-The Best Concept Selected is-Design Idea 2
+
 
 # Justification
 Design Idea No.|Objective|Score Given|Justification|
@@ -52,6 +52,12 @@ Design Idea No.|Objective|Score Given|Justification|
   ||Automatic|-5|Cannot borders automatically|
   ||Multi Colour|0|It can draw multicoloured designs as datum|
 
+
+
+The Best Concept Selected is-Design Idea 2
+
+
+![img2](https://user-images.githubusercontent.com/46934318/52923755-48e65b80-334f-11e9-897a-b9139e13fd24.jpg)
 
 ## Identified sub system list:
 
@@ -99,4 +105,3 @@ spatial interaction|0|1|
 
 
 
-![img2](https://user-images.githubusercontent.com/46934318/52923755-48e65b80-334f-11e9-897a-b9139e13fd24.jpg)
