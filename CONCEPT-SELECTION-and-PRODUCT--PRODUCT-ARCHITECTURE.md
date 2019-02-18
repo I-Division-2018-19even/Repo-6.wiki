@@ -56,6 +56,8 @@ Design Idea No.|Objective|Score Given|Justification|
 
 ## The Best Concept Selected is-Design Idea 2
 
+![selected](https://user-images.githubusercontent.com/46934318/52908610-6825b000-329f-11e9-9dd2-88ad57237d12.jpg)
+
 
 ![img2](https://user-images.githubusercontent.com/46934318/52923755-48e65b80-334f-11e9-897a-b9139e13fd24.jpg)
 
