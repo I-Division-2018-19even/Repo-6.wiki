@@ -56,6 +56,8 @@ Design Idea No.|Objective|Score Given|Justification|
 
 ## The Best Concept Selected is-Design Idea 2
 
+![](https://user-images.githubusercontent.com/46929495/53029485-f8761780-348e-11e9-9014-24ee40d2f736.jpg)
+
 ### Glass box 
 
 ![image](https://user-images.githubusercontent.com/46929495/52996011-4153af00-3442-11e9-8748-edb6fd65e976.png)
