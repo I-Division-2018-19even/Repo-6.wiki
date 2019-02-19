@@ -4,8 +4,8 @@ Identified sub system list:
 
 SL.No|sub system name
 -|-|
-1	
-2
+1|Storing and data unit|	
+2|Drawing unit|
 
 ### subsystem 1
 
