@@ -67,7 +67,7 @@ Design Idea No.|Objective|Score Given|Justification|
 
 
 
-
+### Components Heirarchy
 
 ![image](https://user-images.githubusercontent.com/46929495/52995324-4a438100-3440-11e9-9e78-d3637541ebe5.png)
 
