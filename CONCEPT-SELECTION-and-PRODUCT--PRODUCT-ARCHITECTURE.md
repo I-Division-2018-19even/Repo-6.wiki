@@ -61,9 +61,9 @@ Design Idea No.|Objective|Score Given|Justification|
 ![image](https://user-images.githubusercontent.com/46929495/52996011-4153af00-3442-11e9-8748-edb6fd65e976.png)
 
 
-  Blue-storing and data unit.
+  Blue Colour-storing and data unit.
 
-  Green-drawing unit.
+  Green Colour-drawing unit.
 
 
 
