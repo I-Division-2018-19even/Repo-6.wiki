@@ -1,5 +1,9 @@
 Welcome to the Repo-6 wiki!
 
+
+https://user-images.githubusercontent.com/46929495/52995324-4a438100-3440-11e9-9e78-d3637541ebe5.png
+
+
 Identified sub system list:
 
 SL.No|sub system name
