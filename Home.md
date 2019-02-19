@@ -5,8 +5,8 @@ Welcome to the Repo-6 wiki!
 ![image](https://user-images.githubusercontent.com/46929495/52996011-4153af00-3442-11e9-8748-edb6fd65e976.png)
 
 
+![image](https://user-images.githubusercontent.com/46929495/52995324-4a438100-3440-11e9-9e78-d3637541ebe5.png)
 
-https://user-images.githubusercontent.com/46929495/52995324-4a438100-3440-11e9-9e78-d3637541ebe5.png
 
 
 Identified sub system list:
