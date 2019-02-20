@@ -71,11 +71,11 @@ Design Idea No.|Objective|Score Given|Justification|
 
 ### Components Heirarchy
 
-![image](https://user-images.githubusercontent.com/46929495/52995324-4a438100-3440-11e9-9e78-d3637541ebe5.png)
+![](https://user-images.githubusercontent.com/46929495/53064088-8502f300-34ec-11e9-9d3d-80a1d6af1e00.jpg)
 
 
 
-Identified sub system list:
+### Identified sub system list:
 
 SL.No|sub system name
 -|-|
