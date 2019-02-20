@@ -60,7 +60,7 @@ Design Idea No.|Objective|Score Given|Justification|
 
 ### Glass box 
 
-![image](https://user-images.githubusercontent.com/46929495/52996011-4153af00-3442-11e9-8748-edb6fd65e976.png)
+![](https://user-images.githubusercontent.com/46929495/53064591-61d94300-34ee-11e9-9664-51e8da50eae4.png)
 
 
   Blue Colour-storing and data unit.
