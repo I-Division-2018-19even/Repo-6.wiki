@@ -97,7 +97,7 @@ Between subsystem 1 and subsystem 2:
 * There is flow of electrical energy
 *  Programmes
 * Rangoli powder 
-* There is spatial interaction
+* There is spatial interaction like moving arm.
 
 ### subsystem 2
 
@@ -115,4 +115,4 @@ Between subsystem 2 and subsystem 1
 * There is flow of electrical energy
 *  Programmes
 * Rangoli powder
-* There is spatial interaction
+* There is spatial interaction like moving arm.
