@@ -79,8 +79,8 @@ Design Idea No.|Objective|Score Given|Justification|
 
 SL.No|sub system name
 -|-|
-1|Storing and data unit|	
-2|Drawing unit|
+1|Controlling unit|	
+2|Storing and drawing unit|
 
 ### subsystem 1
 
@@ -112,7 +112,3 @@ spatial interaction|1|
 ### Explanation:  
 
 Between subsystem 2 and subsystem 1
-* There is flow of electrical energy
-*  Programmes
-* Rangoli powder
-* There is spatial interaction like moving arm.
