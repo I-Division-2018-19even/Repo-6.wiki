@@ -21,4 +21,5 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 19|Adapter|-|12 V output|1|-|
 20|Battery|-|-|2|-| 
 21|Rod|nylon|1cm long|2 (for links)|-||
-||||8mm long|1 for (caster wheel)|||
+|||||1 for (caster wheel)|||
+|||||16 for clamps|||
