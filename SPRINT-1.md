@@ -19,11 +19,11 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 14|Pipes|plastic|30 cm long, 5 mm diameter|3|-|
 15|Buttons|-|-|2|-|
 16|Rangoli drawing pen|plastic||1|-|
-17|Stepper motor|-|ULN2003|2|-|
+17|Stepper motor driver|-|ULN2003|2|-|
 18|2 channel relay|-|-|1|-|
 19|Adapter|-|12 V output|1|-|
 20|Battery|-|-|2|-| 
 21|Rod|nylon|1cm long & 7 mm diameter|2 (for links)|-|
 ||||8 mm diameter & 2.2 cm long|1 (for caster wheel)|-|
-||||15 mm diameter & 1.8 cm long|1 (for funnel holder)|-|
+||||15 mm diameter & 15 cm long|1 (for funnel holder)|-|
 |22|screws|Iron|2.5 mm diameter & 1.3 cm long|16 (for clamps)|-|
