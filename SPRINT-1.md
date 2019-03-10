@@ -22,7 +22,7 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 17|Stepper motor driver|-|ULN2003|2|-|
 18|2 channel relay|-|-|1|-|
 19|Adapter|-|12 V output|1|-|
-20|Battery|-|9V output|2|-| 
+20|Battery|-|9V output and battery sizing: 0.4Ah|2|-| 
 21|Rod|nylon|1cm long & 7 mm diameter|2 (for links)|-|
 ||||8 mm diameter & 2.2 cm long|1 (for caster wheel)|-|
 ||||15 mm diameter & 15 cm long|1 (for funnel holder)|-|
