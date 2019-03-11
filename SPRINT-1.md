@@ -12,7 +12,7 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 7|Servo motor|-|-|1|-|
 8|Micro controller|Arduino megaAT2560||1|-|
 9|LED|-|Red colour|1|-|
-10|Wheels|plastic|-|4|-|
+10|Wheels|plastic|outer daimeter 6.5cm, wheel 2.6cm, hub 6mm|4|-|
 11|Caster wheel|plastic|5 cm diameter, thickness 9 mm|1|-|
 12|Motor fixing clamps|Aluminium|5 cm long|4|Cutting|
 13|Motor pipe|Steel|2 cm long|2|Cutting|
