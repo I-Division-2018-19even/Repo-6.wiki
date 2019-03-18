@@ -34,3 +34,5 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 |20|screws|Iron|2.5 mm diameter & 1.3 cm long|16 (for clamps)|-|
 
 # Flow chart of subsystem 1
+
+![](https://user-images.githubusercontent.com/46934318/54517883-22045080-4920-11e9-9f14-a7e433f294d3.png)
