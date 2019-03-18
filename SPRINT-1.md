@@ -32,3 +32,5 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 ||||8 mm diameter & 2.2 cm long|1 (for caster wheel)|-|
 ||||15 mm diameter & 15 cm long|1 (for funnel holder)|-|
 |20|screws|Iron|2.5 mm diameter & 1.3 cm long|16 (for clamps)|-|
+
+# Flow chart of subsystem 1
