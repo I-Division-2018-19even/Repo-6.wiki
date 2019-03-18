@@ -27,7 +27,7 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 15|Rangoli drawing pen|plastic|Length-7cm and Diameter-1.3cm|1|-|
 16|2 channel relay|-|75mA|1|-|
 17|Adapter|-|12 V output|1|-|
-18|Battery|-||2|-| 
+18|Battery|-|Battery sizing 5.195Ah|2|-| 
 19|Rod|nylon|1cm long & 7 mm diameter|2 (for links)|-|
 ||||8 mm diameter & 2.2 cm long|1 (for caster wheel)|-|
 ||||15 mm diameter & 15 cm long|1 (for funnel holder)|-|
