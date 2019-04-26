@@ -37,9 +37,8 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 
 ![](https://user-images.githubusercontent.com/46934318/54517883-22045080-4920-11e9-9f14-a7e433f294d3.png)
 
-# Flow chart of subystem 2
+# CIRCUIT DIAGRAM
 
-![](https://user-images.githubusercontent.com/46934318/54517946-42340f80-4920-11e9-9f57-61b9410e9a6e.png)
 
 # Final Flow chart
 
