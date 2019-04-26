@@ -33,5 +33,9 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 ||||15 mm diameter & 15 cm long|1 (for funnel holder)|-|
 |20|screws|Iron|2.5 mm diameter & 1.3 cm long|16 (for clamps)|-|
 
+# Final Flow chart
+
+![](https://user-images.githubusercontent.com/46934318/54519111-fd5da800-4922-11e9-858c-af2b5a6cf4b3.png)
+
 # CIRCUIT DIAGRAM
 ![](https://user-images.githubusercontent.com/46929495/56801139-9e1c6e80-67d1-11e9-8397-ac6ff4ce45a8.png)
