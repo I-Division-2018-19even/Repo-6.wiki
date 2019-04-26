@@ -39,6 +39,8 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 
 # CIRCUIT DIAGRAM
 
+![](https://user-images.githubusercontent.com/46929495/56799666-3dd7fd80-67ce-11e9-8a72-a7178201e220.png)
+
 
 # Final Flow chart
 
