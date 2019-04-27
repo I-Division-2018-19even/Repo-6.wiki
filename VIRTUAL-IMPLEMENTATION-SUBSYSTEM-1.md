@@ -8,7 +8,17 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 ||||-Length 17cm|
 ||||-Width 4cm|
 ||||Connecting strip 14cm|
-3|Housing of arduino board|Foaming sheet|(10.1 * 53.13 * 1)cm|1|cutting|
+2|Housing of arduino board|Foaming sheet|(10.1 * 53.13 * 1)cm|1|cutting|
+3|DC motor|-|60 rpm, 12 V|2|-|
+4|Servo motor|-|-|2|-|
+5|Micro controller|Arduino megaAT2560||1|-|
+6|Wheels|plastic|outer daimeter 6.5cm, wheel 2.6cm, hub 6mm|2|-|
+7|Caster wheel|plastic|5 cm diameter, thickness 9 mm|2|-|
+8|Motor fixing clamps|Aluminium|Height 4cm, length 14cm, width 4 |4|Cutting|
+9|Motor pipe|Nylon rod|3 cm long|2|Cutting|
+10|Pipes|plastic|30 cm long, 5 mm diameter|3|-|
+11|Rangoli drawing pen|plastic|Length-7cm and Diameter-1.3cm|1|-|
+12|Funnel||1|-|
 
 # Flow chart of subsystem 1
 
