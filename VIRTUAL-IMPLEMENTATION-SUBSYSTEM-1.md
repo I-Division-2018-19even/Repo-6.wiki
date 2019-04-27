@@ -18,6 +18,7 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 9|Motor pipe|Nylon rod|3 cm long|2|Cutting|
 10|Pipes|plastic|30 cm long, 5 mm diameter|3|-|
 11|Rangoli drawing pen|plastic|Length-7cm and Diameter-1.3cm|1|-|
+12|Funnel|plastic|Top radius 5cm,bottom radius 1.5cm and length 7cm|1|-|
 
 
 # Flow chart of subsystem 1
