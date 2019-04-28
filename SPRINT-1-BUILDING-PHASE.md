@@ -1,5 +1,12 @@
 # SUBSYSTEM NAME--CONTROLLING UNIT
+
 ## FABRICATION PLAN-
+
+1.Aluminium sheet cutting for the base
+
+2.Foam sheet cutting for housing of aurdino
+
+3.Aluminium clamps cutting for fixing of motors
 
 ## INTERACTION ASPECT DETAILS
 
