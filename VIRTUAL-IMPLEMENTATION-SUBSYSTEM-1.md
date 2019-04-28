@@ -46,6 +46,13 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 # 3D MODEL
 ![](https://user-images.githubusercontent.com/46929495/56857240-a4088000-6988-11e9-8605-e0959d0c5e36.png)
 
+BILL OF MATERIALS
+
+1|Links|Acrylic sheet|Link 1-20.5cm|5|Laser cutting|
+||||Link 2-18.5cm|
+||||Link 3 and 4-14cm|
+||||Link 5-13cm|
+
 # FLOW CHART OF SUBSYSTEM 2
 ![](https://user-images.githubusercontent.com/46934318/54517946-42340f80-4920-11e9-9f57-61b9410e9a6e.png)
 
