@@ -36,7 +36,7 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 
 
 
-# ---------------------------------------------------------------------------
+# -----------------------------------------------------------------
 
 # SUBSYSTEM 2
 
