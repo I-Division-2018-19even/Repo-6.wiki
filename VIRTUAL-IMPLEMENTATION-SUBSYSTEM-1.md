@@ -22,7 +22,7 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 6|Wheels|plastic|outer daimeter 6.5cm, wheel 2.6cm, hub 6mm|2|-|
 7|Caster wheel|plastic|5 cm diameter, thickness 9 mm|2|-|
 8|Motor fixing clamps|Aluminium|Height 4cm, length 14cm, width 4 |4|Cutting|
-10|Pipes|plastic|5 cm long, 20 mm diameter|2|-|
+9|Pipes|plastic|5 cm long, 20 mm diameter|2|-|
 
 
 # Flow chart of subsystem 1
@@ -49,21 +49,16 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 Serial No.|Part name|Material with which the part is made of|Description about the part|Quantity required|Fabrication process if needed|
 -|-|-|-|-|-|
 1|Funnel|plastic|Top radius 5cm,bottom radius 1.5cm and length 7cm|1|-|
-4|Links|Acrylic sheet|Link 1-20.5cm|5|Laser cutting|
+2|Links|Acrylic sheet|Link 1-20.5cm|5|Laser cutting|
 ||||Link 2-18.5cm|
 ||||Link 3 and 4-14cm|
 ||||Link 5-13cm|
-6|Servo motor|-|-|1|-|
-7|Micro controller|Arduino megaAT2560||1|-|
-9|Caster wheel|plastic|5 cm diameter, thickness 9 mm|1|-|
-13|Rangoli drawing pen|plastic|Length-7cm and Diameter-1.3cm|1|-|
-14|2 channel relay|-|75mA|1|-|
-15|Adapter|-|12 V output|1|-|
-16|Battery|-|Battery sizing 5.195Ah|2|-| 
-17|Rod|nylon|1cm long & 7 mm diameter|2 (for links)|-|
-||||8 mm diameter & 2.2 cm long|1 (for caster wheel)|-|
-||||15 mm diameter & 15 cm long|1 (for funnel holder)|-|
-|18|screws|Iron|2.5 mm diameter & 1.3 cm long|16 (for clamps)|-|
+3|Servo motor|-|-|1|-|
+4|Micro controller|Arduino megaAT2560||1|-|
+5|Caster wheel|plastic|5 cm diameter, thickness 9 mm|1|-|
+6|Rangoli drawing pen|plastic|Length-7cm and Diameter-1.3cm|1|-|
+7|2 channel relay|-|75mA|1|-|
+|8|screws|Iron|2.5 mm diameter & 1.3 cm long|16 (for clamps)|-|
 
 
 # FLOW CHART OF SUBSYSTEM 2
