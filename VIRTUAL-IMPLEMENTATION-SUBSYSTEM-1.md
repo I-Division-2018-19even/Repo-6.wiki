@@ -1,4 +1,5 @@
-![](https://user-images.githubusercontent.com/46929495/56849924-ce225980-6918-11e9-83f3-675390f51f4c.png)
+
+![](https://user-images.githubusercontent.com/46929495/56857161-f006f500-6987-11e9-844c-cdc0a2209dde.png)
 
 # BILL OF MATERIALS
 
