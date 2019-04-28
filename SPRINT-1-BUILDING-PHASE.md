@@ -5,6 +5,169 @@
 
 ## PROGRAM
 
+void setup() {
+
+  // put your setup code here, to run once:
+
+pinMode(7,OUTPUT);
+
+pinMode(8,OUTPUT);
+
+pinMode(10,OUTPUT);
+
+pinMode(11,OUTPUT);
+
+Serial.begin(9600);
+
+}
+
+void loop() {
+
+  // put your main code here, to run repeatedly:
+
+char data=Serial.read();
+
+if(data=='1')
+
+{
+
+  digitalWrite(7,HIGH);
+
+   digitalWrite(8,LOW);
+
+  digitalWrite(10,HIGH);
+
+   digitalWrite(11,LOW); 
+
+   delay(500);
+
+   digitalWrite(7,LOW);
+
+   digitalWrite(10,LOW);
+
+   }
+
+else if(data=='2')
+
+{
+
+  digitalWrite(7,LOW);
+
+   digitalWrite(8,HIGH);
+
+   digitalWrite(10,LOW);
+
+   digitalWrite(11,HIGH); 
+
+   delay(500);
+
+   digitalWrite(8,LOW);
+
+   digitalWrite(11,LOW);
+
+   }
+ 
+ 
+ if(data=='3')
+
+ {
+
+   digitalWrite(7,HIGH);
+
+   digitalWrite(8,LOW);
+
+   delay(500);
+
+   digitalWrite(10,LOW);
+
+   digitalWrite(11,LOW);
+
+   delay(500);
+
+ digitalWrite(7,LOW);
+
+  }
+
+  if(data=='4')
+
+ {
+
+   digitalWrite(7,LOW);
+
+   digitalWrite(8,HIGH);
+
+   delay(500);
+
+   digitalWrite(10,LOW);
+
+   digitalWrite(11,LOW);
+
+   delay(500);
+
+   digitalWrite(8,LOW);
+ 
+  }
+  
+
+  else if(data=='5')
+
+ {
+
+  digitalWrite(10,LOW);
+
+   digitalWrite(11,HIGH);
+
+   delay(500);
+
+   digitalWrite(7,LOW);
+
+   digitalWrite(8,LOW);
+
+   delay(500);
+
+   digitalWrite(11,LOW);
+ 
+  }
+
+  if(data=='6')
+
+ {
+
+   digitalWrite(10,HIGH);
+
+   digitalWrite(11,LOW);
+
+   delay(500);
+
+   digitalWrite(7,LOW);
+
+   digitalWrite(8,LOW);
+
+   delay(500);
+
+   digitalWrite(10,LOW);
+ 
+  }
+ 
+ if(data=='7')
+
+ {
+
+  digitalWrite(10,LOW);
+
+   digitalWrite(11,LOW);
+
+   digitalWrite(7,LOW);
+
+   digitalWrite(8,LOW);
+
+   delay(500);
+  
+  }
+
+} 
+
+
 ## BUILT SUBSYSTEM PHOTO
 
 
