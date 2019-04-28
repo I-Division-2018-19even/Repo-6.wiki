@@ -18,8 +18,7 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 6|Wheels|plastic|outer daimeter 6.5cm, wheel 2.6cm, hub 6mm|2|-|
 7|Caster wheel|plastic|5 cm diameter, thickness 9 mm|2|-|
 8|Motor fixing clamps|Aluminium|Height 4cm, length 14cm, width 4 |4|Cutting|
-9|Motor pipe|Nylon rod|3 cm long|2|Cutting|
-10|Pipes|plastic|30 cm long, 5 mm diameter|3|-|
+10|Pipes|plastic|5 cm long, 20 mm diameter|2|-|
 11|Rangoli drawing pen|plastic|Length-7cm and Diameter-1.3cm|1|-|
 12|Funnel|plastic|Top radius 5cm,bottom radius 1.5cm and length 7cm|1|-|
 
