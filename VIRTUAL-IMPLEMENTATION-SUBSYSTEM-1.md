@@ -1,4 +1,8 @@
 
+# SUBSYSTEM 1
+
+# 3D MODEL
+
 ![](https://user-images.githubusercontent.com/46929495/56857161-f006f500-6987-11e9-844c-cdc0a2209dde.png)
 
 # BILL OF MATERIALS
@@ -31,3 +35,20 @@ Serial No.|Part name|Material with which the part is made of|Description about t
 
 ![](https://user-images.githubusercontent.com/46929495/56799666-3dd7fd80-67ce-11e9-8a72-a7178201e220.png)
 
+
+
+
+# ----------------------------------------------------------------------------
+
+# SUBSYSTEM 2
+
+
+# 3D MODEL
+![](https://user-images.githubusercontent.com/46929495/56857240-a4088000-6988-11e9-8605-e0959d0c5e36.png)
+
+# FLOW CHART OF SUBSYSTEM 2
+![](https://user-images.githubusercontent.com/46934318/54517946-42340f80-4920-11e9-9f57-61b9410e9a6e.png)
+
+# CIRCUIT DIAGRAM
+![](https://user-images.githubusercontent.com/46929495/56799991-e1c1a900-67ce-11e9-9d83-c9e576ad0d9d.png)
+ 
