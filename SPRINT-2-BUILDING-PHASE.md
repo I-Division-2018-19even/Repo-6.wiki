@@ -2,6 +2,8 @@
 
 ## FABRICATION PLAN
 
+1. Laser cutting to make acrylic links
+ 
 ## INTEGRATION ASPECT DETAILS
 
 ## PROGRAM
