@@ -10,6 +10,23 @@
 
 ## INTERACTION ASPECT DETAILS
 
+### subsystem 1
+
+|Aspects|sub system 2|
+-|-|
+energy interaction|1|
+data interaction|1|
+material interaction|1|
+spatial interaction|1|
+
+### Explanation: 
+
+Between subsystem 1 and subsystem 2:
+* There is flow of electrical energy
+*  Programmes
+* Rangoli powder 
+* There is spatial interaction like moving arm.
+
 ## PROGRAM
 
 void setup() {
