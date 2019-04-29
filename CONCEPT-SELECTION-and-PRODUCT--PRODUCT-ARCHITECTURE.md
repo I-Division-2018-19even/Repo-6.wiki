@@ -84,11 +84,11 @@ SL.No|sub system name
 
 ### subsystem 1
 
-||sub system 2|
+|Aspects|sub system 2|
 -|-|
 energy interaction|1|
 data interaction|1|
-material interaction|0|
+material interaction|1|
 spatial interaction|1|
 
 ### Explanation: 
@@ -96,8 +96,8 @@ spatial interaction|1|
 Between subsystem 1 and subsystem 2:
 * There is flow of electrical energy
 *  Programmes
-* There is no material interaction
-* Movement of bot
+* Rangoli powder 
+* There is spatial interaction like moving arm.
 
 ### subsystem 2
 
@@ -111,4 +111,12 @@ spatial interaction|1|
 
 ### Explanation:  
 
-Between subsystem 2 and subsystem 1
+Between subsystem 1 and subsystem 2:
+
+* There is flow of electrical energy
+
+*  Programmes
+
+* Rangoli powder 
+
+* There is spatial interaction like moving arm.
