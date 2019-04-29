@@ -1,3 +1,2 @@
 ### Engineering exploration is a very good course which is introduced in the first year of engineering in our college. Its a course which helps us think creatively and enhances our engineering skills. We got to learn new things and it gave us opportunity to implement our different ideas in terms of course projects.
-### sdfghjk
-    
+### The model we had to create was  RANGOLI BOT.  We had to control the bot using Bluetooth module hence we learnt to build an App. Linkage mechanism was used and we faced difficulty while writing a code for movement of these links as required but then we sorted it out by trial and error method.Controlling the movement of the bot while drawing designs was also quite tough. Even though we faced a lot of problems while building the project we had a very good experience and also got an opportunity to invest our ideas....
