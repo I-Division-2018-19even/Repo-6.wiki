@@ -66,7 +66,7 @@ SI.No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 
 ![design 4](https://user-images.githubusercontent.com/46934318/52895217-30563400-31dd-11e9-8768-2e8ab6844b9f.jpg)
 
-![](https://user-images.githubusercontent.com/46929495/53062683-98f82600-34e7-11e9-8160-f162128fec84.jpg)
+![](https://user-images.githubusercontent.com/46929495/57173460-1b08a300-6de5-11e9-81a4-9908a3dbb3d3.jpeg)
 
 ![DESIGN 2](https://user-images.githubusercontent.com/46929495/52658396-eb05de00-2f20-11e9-8fea-4d797387a88c.jpg)
 
